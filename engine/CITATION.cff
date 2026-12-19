@@ -4,8 +4,10 @@ title: "MVAM v1.164: rule-based C/C++ memory-safety analyser (Paper B replicatio
 version: "1.164"
 license: MIT
 authors:
-  - family-names: "[Family name]"
-    given-names: "[Given name]"
+  - family-names: Cho
+    given-names: Sung-Jun
+    orcid: "https://orcid.org/0009-0003-0354-4353"
+    affiliation: "Chonnam National University"
 identifiers:
   - type: doi
-    value: "[Zenodo DOI to be added]"
+    value: "10.5281/zenodo.25406375"
