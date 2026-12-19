@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "status": "descriptive (BENCH2_PROTOCOL_v0.4)"
+ },
+ "insertion_only": {
+  "dev": {
+   "pairs": 0,
+   "keys": [],
+   "findings": {
+    "mvam_v1164": 0,
+    "cppcheck": 0,
+    "flawfinder": 0,
+    "semgrep": 0
+   }
+  },
+  "val": {
+   "pairs": 1,
+   "keys": [
+    "CVE-2021-36218_647"
+   ],
+   "findings": {
+    "mvam_v1164": 0,
+    "cppcheck": 0,
+    "flawfinder": 0,
+    "semgrep": 0
+   }
+  },
+  "test_T": {
+   "pairs": 0,
+   "keys": [],
+   "findings": {
+    "mvam_v1164": 0,
+    "cppcheck": 0,
+    "flawfinder": 0,
+    "semgrep": 0
+   }
+  }
+ },
+ "op_fallback": {
+  "dev": {
+   "functions": 0,
+   "of": 1225,
+   "findings": {
+    "mvam_v1164": 0,
+    "cppcheck": 0,
+    "flawfinder": 0,
+    "semgrep": 0
+   },
+   "findings_total": {
+    "mvam_v1164": 2563,
+    "cppcheck": 50,
+    "flawfinder": 723,
+    "semgrep": 861
+   }
+  },
+  "val": {
+   "functions": 0,
+   "of": 1031,
+   "findings": {
+    "mvam_v1164": 0,
+    "cppcheck": 0,
+    "flawfinder": 0,
+    "semgrep": 0
+   },
+   "findings_total": {
+    "mvam_v1164": 1605,
+    "cppcheck": 34,
+    "flawfinder": 384,
+    "semgrep": 544
+   }
+  },
+  "test_T": {
+   "functions": 0,
+   "of": 1159,
+   "findings": {
+    "mvam_v1164": 0,
+    "cppcheck": 0,
+    "flawfinder": 0,
+    "semgrep": 0
+   },
+   "findings_total": {
+    "mvam_v1164": 1771,
+    "cppcheck": 43,
+    "flawfinder": 500,
+    "semgrep": 826
+   }
+  }
+ },
+ "later_cohort_profile": {
+  "project_disjoint": {
+   "pairs": 271,
+   "cves": 136,
+   "projects": 84,
+   "commit_years": {
+    "2021": 85,
+    "2022": 116,
+    "2023": 68,
+    "2024": 2
+   },
+   "cwe_share_top": {
+    "CWE-787": 0.247,
+    "CWE-120": 0.192,
+    "CWE-125": 0.155,
+    "CWE-416": 0.111,
+    "CWE-476": 0.1,
+    "CWE-190": 0.059,
+    "CWE-415": 0.037,
+    "CWE-134": 0.037
+   },
+   "function_lines_median": 59,
+   "changed_lines_median": 2
+  },
+  "project_overlapping": {
+   "pairs": 888,
+   "cves": 412,
+   "projects": 49,
+   "commit_years": {
+    "2021": 216,
+    "2022": 391,
+    "2023": 278,
+    "2024": 3
+   },
+   "cwe_share_top": {
+    "CWE-190": 0.18,
+    "CWE-125": 0.177,
+    "CWE-787": 0.164,
+    "CWE-416": 0.155,
+    "CWE-476": 0.142,
+    "CWE-122": 0.054,
+    "CWE-415": 0.05,
+    "CWE-120": 0.026
+   },
+   "function_lines_median": 57.5,
+   "changed_lines_median": 2.0
+  }
+ }
+}

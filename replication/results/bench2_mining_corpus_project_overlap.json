@@ -1,0 +1,63 @@
+{
+ "rules": "Bench2: do the projects of the project-disjoint subset (test_TP) appear in the v1.164 rule-mining corpus?\n\nThe rule-mining corpus (datasets/realcve.json) stores no repository. Repositories are recovered from the\nCVEfixes C/C++ pair scan in two ways:\n  * body match  = a CVEfixes pair of the same CVE whose normalised vulnerable or patched body equals the corpus\n                  pair's func_before / func_after (exact provenance);\n  * CVE match   = every repository that has a fix commit for a corpus CVE (upper bound, includes multi-repo CVEs).\nProjects are compared by build_splits.project_key (aliases, mirrors and code-sharing forks merged).\nWrites results/bench2_mining_corpus_project_overlap.json.\n",
+ "sensitivity_excluding_shared_projects": {
+  "mvam_v1164": {
+   "shared_pair_classes": {
+    "CVE-2021-37600_155": "P_B"
+   },
+   "Acc.B_all": 0.0148,
+   "Acc.B_excluding_shared": 0.0148
+  },
+  "cppcheck": {
+   "shared_pair_classes": {
+    "CVE-2021-37600_155": "P_B"
+   },
+   "Acc.B_all": 0.0185,
+   "Acc.B_excluding_shared": 0.0185
+  },
+  "flawfinder": {
+   "shared_pair_classes": {
+    "CVE-2021-37600_155": "P_B"
+   },
+   "Acc.B_all": 0.0037,
+   "Acc.B_excluding_shared": 0.0037
+  },
+  "semgrep": {
+   "shared_pair_classes": {
+    "CVE-2021-37600_155": "P_V"
+   },
+   "Acc.B_all": 0.0,
+   "Acc.B_excluding_shared": 0.0
+  }
+ },
+ "corpus": {
+  "pairs": 2000,
+  "cves": 843,
+  "cves_found_in_cvefixes_scan": 840,
+  "repos_body_match": 177,
+  "projects_body_match": 161,
+  "repos_cve_match": 177,
+  "projects_cve_match": 161
+ },
+ "test_TP": {
+  "pairs": 271,
+  "cves": 136,
+  "projects": 84
+ },
+ "overlap_body_match": {
+  "projects": 1,
+  "project_keys": [
+   "util-linux"
+  ],
+  "pairs": 1,
+  "cves": 1
+ },
+ "overlap_cve_match": {
+  "projects": 1,
+  "project_keys": [
+   "util-linux"
+  ],
+  "pairs": 1,
+  "cves": 1
+ }
+}

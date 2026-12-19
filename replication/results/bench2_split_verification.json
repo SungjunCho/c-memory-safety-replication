@@ -1,0 +1,103 @@
+{
+ "cve_overlap": {
+  "dev&val": 0,
+  "dev&test_T": 0,
+  "val&test_T": 0
+ },
+ "body_overlap": {
+  "dev&val": 0,
+  "dev&test_T": 0,
+  "val&test_T": 0,
+  "dev&test_TP": 0,
+  "val&test_TP": 0
+ },
+ "test_TP_projects": 84,
+ "test_TP_key_overlap": [],
+ "test_TP_loose_overlap": [
+  "bzip3"
+ ],
+ "test_TP_shared_owner": [
+  "github.com/artifexsoftware",
+  "github.com/ckolivas",
+  "github.com/facebook",
+  "github.com/jsummers",
+  "github.com/libexif",
+  "github.com/nginx",
+  "github.com/troglobit",
+  "github.com/wolfssl"
+ ],
+ "test_TP_shared_owner_pairs": 17,
+ "test_TP_fuzzy_review": [
+  [
+   "openscad",
+   "opensc",
+   1
+  ]
+ ],
+ "stored_vs_recomputed_TP": {
+  "stored": 271,
+  "recomputed": 271
+ },
+ "years": {
+  "dev": {
+   "2007": 5,
+   "2009": 4,
+   "2010": 2,
+   "2011": 25,
+   "2012": 26,
+   "2013": 42,
+   "2014": 68,
+   "2015": 114,
+   "2016": 276,
+   "2017": 355,
+   "2018": 255,
+   "2019": 51,
+   "2020": 2
+  },
+  "val": {
+   "2007": 7,
+   "2011": 1,
+   "2012": 1,
+   "2013": 16,
+   "2016": 24,
+   "2017": 6,
+   "2018": 12,
+   "2019": 321,
+   "2020": 640,
+   "2022": 1,
+   "2023": 2
+  },
+  "test_T_nonTP": {
+   "2021": 216,
+   "2022": 391,
+   "2023": 278,
+   "2024": 3
+  },
+  "test_TP": {
+   "2021": 85,
+   "2022": 116,
+   "2023": 68,
+   "2024": 2
+  }
+ },
+ "cohort_sizes": {
+  "dev": 1225,
+  "val": 1031,
+  "test_T": 1159,
+  "test_T_nonTP": 888,
+  "test_TP": 271,
+  "cves": {
+   "test_T_nonTP": 412,
+   "test_TP": 136
+  }
+ },
+ "accounting_raw_memory_pairs": {
+  "total": 4457,
+  "comment_or_whitespace_only": 189,
+  "duplicate": 607,
+  "dev": 1225,
+  "conflict": 246,
+  "val": 1031,
+  "test_T": 1159
+ }
+}

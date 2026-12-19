@@ -1,0 +1,157 @@
+{
+ "split": "dev",
+ "pairs": 1225,
+ "pairs_sim_ge_0.8": 1043,
+ "systems": {
+  "mvam_v1164": {
+   "all": {
+    "pairs": 1225,
+    "Acc.B": 0.6816,
+    "P_C": 835,
+    "P_V": 130,
+    "P_B": 245,
+    "P_R": 15,
+    "vuln_flag_rate": 0.7878,
+    "patched_flag_rate": 0.1184,
+    "rate_matched_random_Acc.B": 0.6945,
+    "discordant": 850,
+    "discordant_P_C_share": 0.9824,
+    "discordant_binom_p": 0.0
+   },
+   "sim_ge_0.8": {
+    "pairs": 1043,
+    "Acc.B": 0.6539,
+    "P_C": 682,
+    "P_V": 125,
+    "P_B": 225,
+    "P_R": 11,
+    "vuln_flag_rate": 0.7737,
+    "patched_flag_rate": 0.1304,
+    "rate_matched_random_Acc.B": 0.6728,
+    "discordant": 693,
+    "discordant_P_C_share": 0.9841,
+    "discordant_binom_p": 0.0
+   }
+  },
+  "cppcheck": {
+   "all": {
+    "pairs": 1225,
+    "Acc.B": 0.0049,
+    "P_C": 6,
+    "P_V": 17,
+    "P_B": 1201,
+    "P_R": 1,
+    "vuln_flag_rate": 0.0188,
+    "patched_flag_rate": 0.0147,
+    "rate_matched_random_Acc.B": 0.0185,
+    "discordant": 7,
+    "discordant_P_C_share": 0.8571,
+    "discordant_binom_p": 0.125
+   },
+   "sim_ge_0.8": {
+    "pairs": 1043,
+    "Acc.B": 0.0048,
+    "P_C": 5,
+    "P_V": 16,
+    "P_B": 1021,
+    "P_R": 1,
+    "vuln_flag_rate": 0.0201,
+    "patched_flag_rate": 0.0163,
+    "rate_matched_random_Acc.B": 0.0198,
+    "discordant": 6,
+    "discordant_P_C_share": 0.8333,
+    "discordant_binom_p": 0.2188
+   }
+  },
+  "flawfinder": {
+   "all": {
+    "pairs": 1225,
+    "Acc.B": 0.0114,
+    "P_C": 14,
+    "P_V": 217,
+    "P_B": 986,
+    "P_R": 8,
+    "vuln_flag_rate": 0.1886,
+    "patched_flag_rate": 0.1837,
+    "rate_matched_random_Acc.B": 0.1539,
+    "discordant": 22,
+    "discordant_P_C_share": 0.6364,
+    "discordant_binom_p": 0.2863
+   },
+   "sim_ge_0.8": {
+    "pairs": 1043,
+    "Acc.B": 0.0096,
+    "P_C": 10,
+    "P_V": 198,
+    "P_B": 831,
+    "P_R": 4,
+    "vuln_flag_rate": 0.1994,
+    "patched_flag_rate": 0.1937,
+    "rate_matched_random_Acc.B": 0.1608,
+    "discordant": 14,
+    "discordant_P_C_share": 0.7143,
+    "discordant_binom_p": 0.1796
+   }
+  },
+  "semgrep": {
+   "all": {
+    "pairs": 1225,
+    "Acc.B": 0.0082,
+    "P_C": 10,
+    "P_V": 279,
+    "P_B": 932,
+    "P_R": 4,
+    "vuln_flag_rate": 0.2359,
+    "patched_flag_rate": 0.231,
+    "rate_matched_random_Acc.B": 0.1814,
+    "discordant": 14,
+    "discordant_P_C_share": 0.7143,
+    "discordant_binom_p": 0.1796
+   },
+   "sim_ge_0.8": {
+    "pairs": 1043,
+    "Acc.B": 0.0058,
+    "P_C": 6,
+    "P_V": 263,
+    "P_B": 771,
+    "P_R": 3,
+    "vuln_flag_rate": 0.2579,
+    "patched_flag_rate": 0.255,
+    "rate_matched_random_Acc.B": 0.1921,
+    "discordant": 9,
+    "discordant_P_C_share": 0.6667,
+    "discordant_binom_p": 0.5078
+   }
+  },
+  "g2s_probe_k1": {
+   "all": {
+    "pairs": 1225,
+    "Acc.B": 0.0278,
+    "P_C": 34,
+    "P_V": 412,
+    "P_B": 748,
+    "P_R": 31,
+    "vuln_flag_rate": 0.3641,
+    "patched_flag_rate": 0.3616,
+    "rate_matched_random_Acc.B": 0.2324,
+    "discordant": 65,
+    "discordant_P_C_share": 0.5231,
+    "discordant_binom_p": 0.8043
+   },
+   "sim_ge_0.8": {
+    "pairs": 1043,
+    "Acc.B": 0.0201,
+    "P_C": 21,
+    "P_V": 384,
+    "P_B": 622,
+    "P_R": 16,
+    "vuln_flag_rate": 0.3883,
+    "patched_flag_rate": 0.3835,
+    "rate_matched_random_Acc.B": 0.2394,
+    "discordant": 37,
+    "discordant_P_C_share": 0.5676,
+    "discordant_binom_p": 0.5114
+   }
+  }
+ }
+}

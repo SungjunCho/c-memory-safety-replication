@@ -1,0 +1,7 @@
+python 3.13.14 (Windows 11)
+cppcheck 2.21.0 (--enable=all; memory-related CWE identifiers only)
+flawfinder 2.0.20 (--minlevel=1)
+semgrep 1.168.0 (17 local C/C++ memory-safety rules)
+Qwen2.5-Coder-7B-Instruct Q4_K_M via Ollama, CPU; temperature 0, seed 42, context 8192
+CVEfixes v1.0.8 (https://doi.org/10.5281/zenodo.13118970)
+MVAM v1.164 (configuration locked before the benchmark was built)

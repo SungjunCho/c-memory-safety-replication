@@ -1,0 +1,4724 @@
+{
+ "note": "regex markers withheld; each entry clears the listed rules when one of its markers is present",
+ "entries": [
+  {
+   "id": "if-not-ok-return0-v1128",
+   "version": "1.128",
+   "cve": "CVE-2017-6839",
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2017-6839_1233"
+   ]
+  },
+  {
+   "id": "if-do-vnet-v1128",
+   "version": "1.128",
+   "cve": "CVE-2017-14497",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-14497_1041"
+   ]
+  },
+  {
+   "id": "if-rc-uwbd-task-v1128",
+   "version": "1.128",
+   "cve": "CVE-2017-16526",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-16526_1078"
+   ]
+  },
+  {
+   "id": "if-mixer-disconnected-v1128",
+   "version": "1.128",
+   "cve": "CVE-2017-16527",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-16527_1079"
+   ]
+  },
+  {
+   "id": "client-princ-ternary-v1129",
+   "version": "1.129",
+   "cve": "CVE-2017-17439",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2017-17439_1104"
+   ]
+  },
+  {
+   "id": "ikev2-idp-ext-cast-v1129",
+   "version": "1.129",
+   "cve": "CVE-2017-13690",
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2017-13690_1024"
+   ]
+  },
+  {
+   "id": "coerce-reg-to-size-v1129",
+   "version": "1.129",
+   "cve": "CVE-2017-16996",
+   "clear_rules": [
+    "defuse-tainted-index"
+   ],
+   "pairs": [
+    "CVE-2017-16996_1101"
+   ]
+  },
+  {
+   "id": "rfc2253-subject-dn-v1129",
+   "version": "1.129",
+   "cve": "CVE-2017-15088",
+   "clear_rules": [
+    "null-deref",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2017-15088_1050"
+   ]
+  },
+  {
+   "id": "fat-size-and-printf-v1130",
+   "version": "1.130",
+   "cve": "CVE-2016-4804",
+   "clear_rules": [
+    "div-by-zero",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-4804_575"
+   ]
+  },
+  {
+   "id": "size-t-lendelim-delim-size-v1131",
+   "version": "1.131",
+   "cve": "CVE-2016-6872",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "memcpy-var-len-unbounded",
+    "signed-length-bypass"
+   ],
+   "pairs": [
+    "CVE-2016-6872_683"
+   ]
+  },
+  {
+   "id": "if-likely-serio-filtered-v1131",
+   "version": "1.131",
+   "cve": "CVE-2017-18079",
+   "clear_rules": [
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-18079_1115"
+   ]
+  },
+  {
+   "id": "gpio-dev-pctrl-devm-pinctrl-v1132",
+   "version": "1.132",
+   "cve": "CVE-2017-18174",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-18174_1117"
+   ]
+  },
+  {
+   "id": "std-string-k1-reinterpret-key-v1132",
+   "version": "1.132",
+   "cve": "CVE-2017-18184",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2017-18184_1118"
+   ]
+  },
+  {
+   "id": "gnutls-free-value2-data-and-v1133",
+   "version": "1.133",
+   "cve": "CVE-2017-5334",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2017-5334_1176"
+   ]
+  },
+  {
+   "id": "if-offset-0-and-v1133",
+   "version": "1.133",
+   "cve": "CVE-2017-6347",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-6347_1214"
+   ]
+  },
+  {
+   "id": "if-res-size-t-1-res-size-t-2-and-v1133",
+   "version": "1.133",
+   "cve": "CVE-2017-20006",
+   "clear_rules": [
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-20006_1157"
+   ]
+  },
+  {
+   "id": "size-t-input-string-size-and-v1133",
+   "version": "1.133",
+   "cve": "CVE-2017-2920",
+   "clear_rules": [
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2017-2920_1172"
+   ]
+  },
+  {
+   "id": "if-strlen-p-gt8-and-v1133",
+   "version": "1.133",
+   "cve": "CVE-2017-6418",
+   "clear_rules": [
+    "while-index-unbounded",
+    "while-isspace-signed-deref"
+   ],
+   "pairs": [
+    "CVE-2017-6418_1219"
+   ]
+  },
+  {
+   "id": "if-ok-ok-false-and-v1134",
+   "version": "1.134",
+   "cve": "CVE-2017-6839",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-6839_1232"
+   ]
+  },
+  {
+   "id": "if-s-codec-id-av-codec-id-jv-and-v1134",
+   "version": "1.134",
+   "cve": "CVE-2017-7865",
+   "clear_rules": [
+    "defuse-tainted-index"
+   ],
+   "pairs": [
+    "CVE-2017-7865_1303"
+   ]
+  },
+  {
+   "id": "hid-i-plus-size-gt-length-v1135",
+   "version": "1.135",
+   "cve": "CVE-2017-16643",
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-16643"
+   ]
+  },
+  {
+   "id": "tcp-hdrlen-vs-len-sizeof-v1135",
+   "version": "1.135",
+   "cve": "CVE-2017-18017",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-18017"
+   ]
+  },
+  {
+   "id": "if-caplentoobig-v1135",
+   "version": "1.135",
+   "cve": "CVE-2017-6429",
+   "clear_rules": [
+    "while-index-unbounded",
+    "for-limit-unbounded-index",
+    "defuse-tainted-copy",
+    "defuse-tainted-read-len"
+   ],
+   "pairs": [
+    "CVE-2017-6429"
+   ]
+  },
+  {
+   "id": "usb-cypress-writemem-hexline-and-v1135",
+   "version": "1.135",
+   "cve": "CVE-2017-8061",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-8061_1313"
+   ]
+  },
+  {
+   "id": "buf-kmalloc-4-catc-write-and-v1135",
+   "version": "1.135",
+   "cve": "CVE-2017-8070",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-8070_1330"
+   ]
+  },
+  {
+   "id": "nd-tcheck-32bits-pptr-plus1-v1136",
+   "version": "1.136",
+   "cve": "CVE-2017-13053",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2017-13053"
+   ]
+  },
+  {
+   "id": "if-cp-eq-null-v1136",
+   "version": "1.136",
+   "cve": "CVE-2017-13039",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2017-13039"
+   ]
+  },
+  {
+   "id": "if-char-cnt-eq-0-v1136",
+   "version": "1.136",
+   "cve": "CVE-2017-14166",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-14166"
+   ]
+  },
+  {
+   "id": "wpg-palette-start-gt-num-v1136",
+   "version": "1.136",
+   "cve": "CVE-2017-16546",
+   "clear_rules": [
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2017-16546"
+   ]
+  },
+  {
+   "id": "fscanf-pg31-width-v1136",
+   "version": "1.136",
+   "cve": "CVE-2017-14041",
+   "clear_rules": [
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2017-14041"
+   ]
+  },
+  {
+   "id": "if-not-chunk-length-i-v1136",
+   "version": "1.136",
+   "cve": "CVE-2017-11664",
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "parser-size-underflow",
+    "div-by-zero",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": [
+    "CVE-2017-11664"
+   ]
+  },
+  {
+   "id": "char-command-largs-null-v1136",
+   "version": "1.136",
+   "cve": "CVE-2016-6187",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "memcpy-var-len-unbounded",
+    "defuse-tainted-index",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2016-6187"
+   ]
+  },
+  {
+   "id": "if-dbg-data-len-20-and-v1136",
+   "version": "1.136",
+   "cve": "CVE-2018-11379",
+   "clear_rules": [
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2018-11379_1440"
+   ]
+  },
+  {
+   "id": "if-to-needle-5-rc-and-v1136",
+   "version": "1.136",
+   "cve": "CVE-2018-11381",
+   "clear_rules": [
+    "defuse-tainted-allocsize"
+   ],
+   "pairs": [
+    "CVE-2018-11381_1445"
+   ]
+  },
+  {
+   "id": "if-npix-stack-top-stackp-and-v1136",
+   "version": "1.136",
+   "cve": "CVE-2018-10717",
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2018-10717_1428"
+   ]
+  },
+  {
+   "id": "mutt-bcache-get-put-commit-and-v1136",
+   "version": "1.136",
+   "cve": "CVE-2018-14362",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2018-14362_1514"
+   ]
+  },
+  {
+   "id": "xfs-dinode-verify-fork-data-attr-and-v1136",
+   "version": "1.136",
+   "cve": "CVE-2018-13095",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2018-13095_1484"
+   ]
+  },
+  {
+   "id": "mutt-mem-malloc-b64-decode-and-v1136",
+   "version": "1.136",
+   "cve": "CVE-2018-14359",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2018-14359_1509"
+   ]
+  },
+  {
+   "id": "session-estab-sesskey-v1137",
+   "version": "1.137",
+   "cve": "CVE-2018-1066",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2018-1066"
+   ]
+  },
+  {
+   "id": "heap-overflow-sanity-check-v1137",
+   "version": "1.137",
+   "cve": "CVE-2016-10064",
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "oob-read",
+    "while-index-unbounded",
+    "div-by-zero"
+   ],
+   "pairs": [
+    "CVE-2016-10064"
+   ]
+  },
+  {
+   "id": "if-not-base-len-return-null-v1137",
+   "version": "1.137",
+   "cve": "CVE-2016-10197",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "defuse-tainted-index",
+    "memcpy-var-len-unbounded",
+    "oob-write",
+    "signed-length-bypass",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-10197"
+   ]
+  },
+  {
+   "id": "if-is-err-handle-v1137",
+   "version": "1.137",
+   "cve": "CVE-2016-9120",
+   "clear_rules": [
+    "defuse-tainted-read-len"
+   ],
+   "pairs": [
+    "CVE-2016-9120"
+   ]
+  },
+  {
+   "id": "if-sx-sy-lt-10-v1137",
+   "version": "1.137",
+   "cve": "CVE-2017-11464",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2017-11464"
+   ]
+  },
+  {
+   "id": "tiff-error-predictor-encode-tile-v1137",
+   "version": "1.137",
+   "cve": "CVE-2016-9535",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "memcpy-var-len-unbounded"
+   ],
+   "pairs": [
+    "CVE-2016-9535"
+   ]
+  },
+  {
+   "id": "c-maximum-tbln-v1137",
+   "version": "1.137",
+   "cve": "CVE-2013-2127",
+   "clear_rules": [
+    "div-by-zero",
+    "off-by-one-loop",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": [
+    "CVE-2013-2127"
+   ]
+  },
+  {
+   "id": "qeth-req-len-bufsize-v1137",
+   "version": "1.137",
+   "cve": "CVE-2013-6381",
+   "clear_rules": [
+    "signed-length-bypass",
+    "unchecked-param-deref",
+    "uninit-var-use",
+    "err-ptr-deref"
+   ],
+   "pairs": [
+    "CVE-2013-6381"
+   ]
+  },
+  {
+   "id": "vterm-allocator-free-no-if-buffer-v1137",
+   "version": "1.137",
+   "cve": "CVE-2018-20786",
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2018-20786"
+   ]
+  },
+  {
+   "id": "icmp-length-ext-nd-ttest2-v1138",
+   "version": "1.138",
+   "cve": "CVE-2017-12895",
+   "clear_rules": [
+    "strncpy-no-null-term"
+   ],
+   "pairs": [
+    "CVE-2017-12895"
+   ]
+  },
+  {
+   "id": "stringlen-gt-nfsx-v3fhmax-v1138",
+   "version": "1.138",
+   "cve": "CVE-2017-13001",
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2017-13001"
+   ]
+  },
+  {
+   "id": "return-err-eq0-nf-accept-v1138",
+   "version": "1.138",
+   "cve": "CVE-2016-9755",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-9755"
+   ]
+  },
+  {
+   "id": "image2-null-or-tmp-eq-image2-v1138",
+   "version": "1.138",
+   "cve": "ImageMagick-image2",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": []
+  },
+  {
+   "id": "bytes-rw-verify-area-v1138",
+   "version": "1.138",
+   "cve": "CVE-2012-6701",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2012-6701"
+   ]
+  },
+  {
+   "id": "cfm-length-exact-1-plus-4-or-16-v1138",
+   "version": "1.138",
+   "cve": "CVE-2017-13052",
+   "clear_rules": [
+    "tcpdump-dissector-no-tcheck"
+   ],
+   "pairs": [
+    "CVE-2017-13052"
+   ]
+  },
+  {
+   "id": "if-truncated-goto-trunc-v1138",
+   "version": "1.138",
+   "cve": "CVE-2017-12902",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2017-12902"
+   ]
+  },
+  {
+   "id": "unsigned-int-name-len-v1138",
+   "version": "1.138",
+   "cve": "CVE-2011-3191",
+   "clear_rules": [
+    "signed-length-bypass",
+    "defuse-tainted-copy",
+    "null-deref",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2011-3191"
+   ]
+  },
+  {
+   "id": "cdf-short-sec-size-ss-i-j-v1138",
+   "version": "1.138",
+   "cve": "CVE-2012-1571",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "oob-read",
+    "defuse-tainted-index"
+   ],
+   "pairs": [
+    "CVE-2012-1571"
+   ]
+  },
+  {
+   "id": "pixel-ptr-init-minus4-v1138",
+   "version": "1.138",
+   "cve": "CVE-2013-7009",
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-index"
+   ],
+   "pairs": [
+    "CVE-2013-7009"
+   ]
+  },
+  {
+   "id": "static-cs-start-set-0-v1138",
+   "version": "1.138",
+   "cve": "CVE-2015-3905",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-copy",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": [
+    "CVE-2015-3905"
+   ]
+  },
+  {
+   "id": "if-ret-eq-1-brace-v1138",
+   "version": "1.138",
+   "cve": "CVE-2017-11176",
+   "clear_rules": [
+    "err-ptr-deref"
+   ],
+   "pairs": [
+    "CVE-2017-11176"
+   ]
+  },
+  {
+   "id": "null-eq-ptr-line-v1138",
+   "version": "1.138",
+   "cve": "CVE-2017-12424",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-12424"
+   ]
+  },
+  {
+   "id": "memcpy-tim-bitmap-length-minus3-v1138",
+   "version": "1.138",
+   "cve": "CVE-2017-13008",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2017-13008"
+   ]
+  },
+  {
+   "id": "for-i-length-and-star-data-v1138",
+   "version": "1.138",
+   "cve": "CVE-2017-13032",
+   "clear_rules": [
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-13032"
+   ]
+  },
+  {
+   "id": "pct-in-alloc-gt2-v1139",
+   "version": "1.139",
+   "cve": "CVE-2013-2174",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "oob-write",
+    "unchecked-param-deref",
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2013-2174_122"
+   ]
+  },
+  {
+   "id": "if-w-linebreak-or-glyphs-v1139",
+   "version": "1.139",
+   "cve": "CVE-2016-7969",
+   "clear_rules": [
+    "memory-leak",
+    "oob-read",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": [
+    "CVE-2016-7969_719"
+   ]
+  },
+  {
+   "id": "if-bad-format-print-gdes-v1139",
+   "version": "1.139",
+   "cve": "CVE-2014-6262",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "div-by-zero",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2014-6262_226"
+   ]
+  },
+  {
+   "id": "rc-scsi-disk-emulate-command-v1139",
+   "version": "1.139",
+   "cve": "CVE-2011-3346",
+   "clear_rules": [
+    "div-by-zero",
+    "uninit-iov-buffer"
+   ],
+   "pairs": [
+    "CVE-2011-3346_23"
+   ]
+  },
+  {
+   "id": "if-not-security-decrypt-v1139",
+   "version": "1.139",
+   "cve": "CVE-2013-4118",
+   "clear_rules": [
+    "defuse-tainted-read-len",
+    "stream-length-unvalidated"
+   ],
+   "pairs": [
+    "CVE-2013-4118_127"
+   ]
+  },
+  {
+   "id": "elen-plus-length-component-ident-v1139",
+   "version": "1.139",
+   "cve": "CVE-2014-9728",
+   "clear_rules": [
+    "bounds-arithmetic-flip",
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2014-9728_263"
+   ]
+  },
+  {
+   "id": "if-tokenpos-ge-tokenlen-minus1-v1139",
+   "version": "1.139",
+   "cve": "CVE-2015-8863",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "realloc-mul-no-overflow"
+   ],
+   "pairs": [
+    "CVE-2015-8863_385"
+   ]
+  },
+  {
+   "id": "memcpy-buf-data-state-xsize-v1139",
+   "version": "1.139",
+   "cve": "CVE-2016-0775",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2016-0775_408"
+   ]
+  },
+  {
+   "id": "if-icy-metaint-lt-data-read-v1139",
+   "version": "1.139",
+   "cve": "CVE-2016-10190",
+   "clear_rules": [
+    "defuse-tainted-read-len",
+    "http-read-offbyone"
+   ],
+   "pairs": [
+    "CVE-2016-10190_450"
+   ]
+  },
+  {
+   "id": "r-k5memdup0-realm-v1139",
+   "version": "1.139",
+   "cve": "CVE-2015-2697",
+   "clear_rules": [
+    "null-deref",
+    "oob-read",
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2015-2697_322"
+   ]
+  },
+  {
+   "id": "snd-ctl-notify-mask-value-id-v1139",
+   "version": "1.139",
+   "cve": "CVE-2014-4653",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2014-4653_219"
+   ]
+  },
+  {
+   "id": "if-name0-eq-name-size-minus1-v1139",
+   "version": "1.139",
+   "cve": "CVE-2017-14643",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2017-14643_1047"
+   ]
+  },
+  {
+   "id": "image-comps-dy-mismatch-v1139",
+   "version": "1.139",
+   "cve": "CVE-2016-4796",
+   "clear_rules": [
+    "array-shift-after-resize",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2016-4796_573"
+   ]
+  },
+  {
+   "id": "else-if-tga-bpp32-alphabits-v1139",
+   "version": "1.139",
+   "cve": "CVE-2016-6214",
+   "clear_rules": [
+    "null-deref",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-6214_667"
+   ]
+  },
+  {
+   "id": "if-nlh-nlmsg-len-lt-hdrlen-v1139",
+   "version": "1.139",
+   "cve": "CVE-2016-7917",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-7917_718"
+   ]
+  },
+  {
+   "id": "jpc-tsfb-band-bnds-maxbands-v1139",
+   "version": "1.139",
+   "cve": "CVE-2016-9560",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-9560_851"
+   ]
+  },
+  {
+   "id": "size-nr-pages-buf-page-size-v1139",
+   "version": "1.139",
+   "cve": "CVE-2016-9754",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-9754_858"
+   ]
+  },
+  {
+   "id": "if-chassis-id-length-ne-ether-v1139",
+   "version": "1.139",
+   "cve": "CVE-2017-13052",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-13052_1015"
+   ]
+  },
+  {
+   "id": "print-primaries-color-primaries-v1139",
+   "version": "1.139",
+   "cve": "CVE-2017-14225",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-14225_1040"
+   ]
+  },
+  {
+   "id": "zend-call-function-arg-replace-v1139",
+   "version": "1.139",
+   "cve": "CVE-2016-5768",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2016-5768_635"
+   ]
+  },
+  {
+   "id": "nd-tcheck2-bp-hlen-16-v1140",
+   "version": "1.140",
+   "cve": "CVE-2017-13009",
+   "clear_rules": [
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-13009_968"
+   ]
+  },
+  {
+   "id": "tif-dir-td-stripoffset-ne-null-v1140",
+   "version": "1.140",
+   "cve": "CVE-2018-5360",
+   "clear_rules": [
+    "null-deref",
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2018-5360_1829"
+   ]
+  },
+  {
+   "id": "name-len-40-memcmp-content-name-v1140",
+   "version": "1.140",
+   "cve": "CVE-2019-1010305",
+   "clear_rules": [
+    "defuse-tainted-read-len",
+    "oob-read",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2019-1010305_1971"
+   ]
+  },
+  {
+   "id": "if-l-gt-unsigned-buf-n-p-v1140",
+   "version": "1.140",
+   "cve": "CVE-2016-3178",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-write",
+    "signed-length-bypass"
+   ],
+   "pairs": [
+    "CVE-2016-3178_546"
+   ]
+  },
+  {
+   "id": "debug-print-cmd-pct-s-v1140",
+   "version": "1.140",
+   "cve": "CVE-2015-10088",
+   "clear_rules": [
+    "null-deref",
+    "use-after-free"
+   ],
+   "pairs": [
+    "CVE-2015-10088_283"
+   ]
+  },
+  {
+   "id": "bp-and-xfs-da-shrink-inode-v1140",
+   "version": "1.140",
+   "cve": "CVE-2018-13094",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-copy",
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2018-13094_1483"
+   ]
+  },
+  {
+   "id": "cve-2014-9050-253-v1141",
+   "version": "1.141",
+   "cve": "CVE-2014-9050",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "div-by-zero",
+    "double-free",
+    "for-limit-unbounded-index",
+    "oob-read",
+    "realloc2-mul-no-overflow",
+    "use-after-free"
+   ],
+   "pairs": [
+    "CVE-2014-9050_253"
+   ]
+  },
+  {
+   "id": "cve-2015-4645-345-v1141",
+   "version": "1.141",
+   "cve": "CVE-2015-4645",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "for-limit-unbounded-index",
+    "int-overflow-alloc",
+    "realloc-loss",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2015-4645_345"
+   ]
+  },
+  {
+   "id": "cve-2016-7425-706-v1141",
+   "version": "1.141",
+   "cve": "CVE-2016-7425",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "memcpy-var-len-unbounded",
+    "signed-length-bypass",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-7425_706"
+   ]
+  },
+  {
+   "id": "cve-2017-6418-1218-v1141",
+   "version": "1.141",
+   "cve": "CVE-2017-6418",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read",
+    "while-isspace-signed-deref"
+   ],
+   "pairs": [
+    "CVE-2017-6418_1218"
+   ]
+  },
+  {
+   "id": "cve-2017-7946-1309-v1141",
+   "version": "1.141",
+   "cve": "CVE-2017-7946",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-read-len",
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2017-7946_1309"
+   ]
+  },
+  {
+   "id": "cve-2016-10190-445-v1141",
+   "version": "1.141",
+   "cve": "CVE-2016-10190",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "null-deref",
+    "signed-length-bypass"
+   ],
+   "pairs": [
+    "CVE-2016-10190_445"
+   ]
+  },
+  {
+   "id": "cve-2017-7946-1311-v1141",
+   "version": "1.141",
+   "cve": "CVE-2017-7946",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-read-len",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2017-7946_1311"
+   ]
+  },
+  {
+   "id": "cve-2013-7020-162-v1141",
+   "version": "1.141",
+   "cve": "CVE-2013-7020",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "memcpy-type-overrun",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2013-7020_162"
+   ]
+  },
+  {
+   "id": "cve-2018-1065-1423-v1141",
+   "version": "1.141",
+   "cve": "CVE-2018-1065",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2018-1065_1423"
+   ]
+  },
+  {
+   "id": "cve-2017-17081-1103-v1141",
+   "version": "1.141",
+   "cve": "CVE-2017-17081",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "for-limit-unbounded-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-17081_1103"
+   ]
+  },
+  {
+   "id": "cve-2018-0500-1397-v1141",
+   "version": "1.141",
+   "cve": "CVE-2018-0500",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2018-0500_1397"
+   ]
+  },
+  {
+   "id": "cve-2016-4804-576-v1141",
+   "version": "1.141",
+   "cve": "CVE-2016-4804",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "div-by-zero",
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2016-4804_576"
+   ]
+  },
+  {
+   "id": "cve-2017-6839-1231-v1141",
+   "version": "1.141",
+   "cve": "CVE-2017-6839",
+   "clear_rules": [
+    "defuse-tainted-read-len",
+    "div-by-zero"
+   ],
+   "pairs": [
+    "CVE-2017-6839_1231"
+   ]
+  },
+  {
+   "id": "cve-2018-17294-1681-v1141",
+   "version": "1.141",
+   "cve": "CVE-2018-17294",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2018-17294_1681"
+   ]
+  },
+  {
+   "id": "cve-2019-11929-1998-v1141",
+   "version": "1.141",
+   "cve": "CVE-2019-11929",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "signed-length-bypass"
+   ],
+   "pairs": [
+    "CVE-2019-11929_1998"
+   ]
+  },
+  {
+   "id": "cve-2018-14359-1507-v1141",
+   "version": "1.141",
+   "cve": "CVE-2018-14359",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2018-14359_1507"
+   ]
+  },
+  {
+   "id": "cve-2014-0049-174-v1141",
+   "version": "1.141",
+   "cve": "CVE-2014-0049",
+   "clear_rules": [
+    "check-after-use",
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2014-0049_174"
+   ]
+  },
+  {
+   "id": "cve-2016-8658-731-v1141",
+   "version": "1.141",
+   "cve": "CVE-2016-8658",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-8658_731"
+   ]
+  },
+  {
+   "id": "cve-2017-16531-1083-v1141",
+   "version": "1.141",
+   "cve": "CVE-2017-16531",
+   "clear_rules": [
+    "oob-write",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-16531_1083"
+   ]
+  },
+  {
+   "id": "cve-2017-6349-1215-v1141",
+   "version": "1.141",
+   "cve": "CVE-2017-6349",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2017-6349_1215"
+   ]
+  },
+  {
+   "id": "cve-2018-16749-1673-v1141",
+   "version": "1.141",
+   "cve": "CVE-2018-16749",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2018-16749_1673"
+   ]
+  },
+  {
+   "id": "cve-2013-4588-152-v1141",
+   "version": "1.141",
+   "cve": "CVE-2013-4588",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "defuse-tainted-read-len"
+   ],
+   "pairs": [
+    "CVE-2013-4588_152"
+   ]
+  },
+  {
+   "id": "cve-2015-8865-386-v1141",
+   "version": "1.141",
+   "cve": "CVE-2015-8865",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2015-8865_386"
+   ]
+  },
+  {
+   "id": "cve-2017-5548-1187-v1141",
+   "version": "1.141",
+   "cve": "CVE-2017-5548",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2017-5548_1187"
+   ]
+  },
+  {
+   "id": "cve-2017-7863-1302-v1141",
+   "version": "1.141",
+   "cve": "CVE-2017-7863",
+   "clear_rules": [
+    "bytestream-no-left-check",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2017-7863_1302"
+   ]
+  },
+  {
+   "id": "cve-2017-7862-1301-v1142",
+   "version": "1.142",
+   "cve": "CVE-2017-7862",
+   "clear_rules": [
+    "bytestream-no-left-check",
+    "defuse-tainted-copy",
+    "defuse-tainted-index",
+    "div-by-zero",
+    "for-limit-unbounded-index",
+    "oob-read",
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2017-7862_1301"
+   ]
+  },
+  {
+   "id": "cve-2015-8011-368-v1142",
+   "version": "1.142",
+   "cve": "CVE-2015-8011",
+   "clear_rules": [
+    "bounds-arithmetic-flip",
+    "check-after-use",
+    "memcpy-type-overrun",
+    "unchecked-malloc-deref",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2015-8011_368"
+   ]
+  },
+  {
+   "id": "cve-2016-4797-574-v1142",
+   "version": "1.142",
+   "cve": "CVE-2016-4797",
+   "clear_rules": [
+    "check-after-use",
+    "defuse-tainted-allocsize",
+    "defuse-tainted-index",
+    "div-by-zero",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-4797_574"
+   ]
+  },
+  {
+   "id": "cve-2017-9761-1376-v1142",
+   "version": "1.142",
+   "cve": "CVE-2017-9761",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-copy",
+    "null-deref",
+    "signed-length-bypass",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": [
+    "CVE-2017-9761_1376"
+   ]
+  },
+  {
+   "id": "cve-2018-10191-1409-v1142",
+   "version": "1.142",
+   "cve": "CVE-2018-10191",
+   "clear_rules": [
+    "bounds-arithmetic-flip",
+    "defuse-tainted-index",
+    "null-deref",
+    "oob-read",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2018-10191_1409"
+   ]
+  },
+  {
+   "id": "cve-2018-20748-1787-v1142",
+   "version": "1.142",
+   "cve": "CVE-2018-20748",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-copy",
+    "memory-leak",
+    "oob-write",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": [
+    "CVE-2018-20748_1787"
+   ]
+  },
+  {
+   "id": "cve-2018-20847-1809-v1142",
+   "version": "1.142",
+   "cve": "CVE-2018-20847",
+   "clear_rules": [
+    "check-after-use",
+    "defuse-tainted-allocsize",
+    "defuse-tainted-index",
+    "div-by-zero",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2018-20847_1809"
+   ]
+  },
+  {
+   "id": "cve-2018-5729-1830-v1142",
+   "version": "1.142",
+   "cve": "CVE-2018-5729",
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "null-deref",
+    "off-by-one-loop",
+    "oob-read",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2018-5729_1830"
+   ]
+  },
+  {
+   "id": "cve-2016-3178-546-v1142",
+   "version": "1.142",
+   "cve": "CVE-2016-3178",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-read-len",
+    "unchecked-malloc-deref",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-3178_546"
+   ]
+  },
+  {
+   "id": "cve-2016-7412-702-v1142",
+   "version": "1.142",
+   "cve": "CVE-2016-7412",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "defuse-tainted-index",
+    "oob-read",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2016-7412_702"
+   ]
+  },
+  {
+   "id": "cve-2016-8339-720-v1142",
+   "version": "1.142",
+   "cve": "CVE-2016-8339",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "for-limit-unbounded-index",
+    "oob-read",
+    "uninit-var-use"
+   ],
+   "pairs": [
+    "CVE-2016-8339_720"
+   ]
+  },
+  {
+   "id": "cve-2016-8687-734-v1142",
+   "version": "1.142",
+   "cve": "CVE-2016-8687",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "fixed-array-index-unbounded",
+    "null-deref",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2016-8687_734"
+   ]
+  },
+  {
+   "id": "cve-2017-7856-1300-v1142",
+   "version": "1.142",
+   "cve": "CVE-2017-7856",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "div-by-zero",
+    "for-limit-unbounded-index",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2017-7856_1300"
+   ]
+  },
+  {
+   "id": "cve-2017-9992-1392-v1142",
+   "version": "1.142",
+   "cve": "CVE-2017-9992",
+   "clear_rules": [
+    "bytestream-no-left-check",
+    "defuse-tainted-index",
+    "for-limit-unbounded-index",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2017-9992_1392"
+   ]
+  },
+  {
+   "id": "cve-2018-13300-1485-v1142",
+   "version": "1.142",
+   "cve": "CVE-2018-13300",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "init-get-bits8-unchecked",
+    "null-deref",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2018-13300_1485"
+   ]
+  },
+  {
+   "id": "cve-2018-7584-1860-v1142",
+   "version": "1.142",
+   "cve": "CVE-2018-7584",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "null-deref",
+    "oob-write",
+    "strncpy-no-null-term"
+   ],
+   "pairs": [
+    "CVE-2018-7584_1860"
+   ]
+  },
+  {
+   "id": "cve-2012-6712-106-v1142",
+   "version": "1.142",
+   "cve": "CVE-2012-6712",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2012-6712_106"
+   ]
+  },
+  {
+   "id": "cve-2013-4312-144-v1142",
+   "version": "1.142",
+   "cve": "CVE-2013-4312",
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2013-4312_144"
+   ]
+  },
+  {
+   "id": "cve-2017-20006-1158-v1142",
+   "version": "1.142",
+   "cve": "CVE-2017-20006",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "for-limit-unbounded-index",
+    "oob-write"
+   ],
+   "pairs": [
+    "CVE-2017-20006_1158"
+   ]
+  },
+  {
+   "id": "cve-2017-7870-1306-v1142",
+   "version": "1.142",
+   "cve": "CVE-2017-7870",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-7870_1306"
+   ]
+  },
+  {
+   "id": "cve-2018-16839-1675-v1142",
+   "version": "1.142",
+   "cve": "CVE-2018-16839",
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-copy",
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2018-16839_1675"
+   ]
+  },
+  {
+   "id": "record-recent-object-name-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-2315",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-2315_496",
+    "CVE-2016-2324_509"
+   ]
+  },
+  {
+   "id": "cve-2016-10249-468-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-10249",
+   "clear_rules": [
+    "defuse-tainted-allocsize"
+   ],
+   "pairs": [
+    "CVE-2016-10249_468"
+   ]
+  },
+  {
+   "id": "cve-2016-10249-469-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-10249",
+   "clear_rules": [
+    "defuse-tainted-allocsize"
+   ],
+   "pairs": [
+    "CVE-2016-10249_469"
+   ]
+  },
+  {
+   "id": "cve-2016-5116-612-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-5116",
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2016-5116_612"
+   ]
+  },
+  {
+   "id": "cve-2016-5352-616-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-5352",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2016-5352_616"
+   ]
+  },
+  {
+   "id": "cve-2016-5735-624-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-5735",
+   "clear_rules": [
+    "memory-leak"
+   ],
+   "pairs": [
+    "CVE-2016-5735_624"
+   ]
+  },
+  {
+   "id": "cve-2016-5844-662-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-5844",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-5844_662"
+   ]
+  },
+  {
+   "id": "cve-2016-6327-669-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-6327",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-6327_669"
+   ]
+  },
+  {
+   "id": "cve-2016-6870-680-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-6870",
+   "clear_rules": [
+    "double-free"
+   ],
+   "pairs": [
+    "CVE-2016-6870_680"
+   ]
+  },
+  {
+   "id": "cve-2016-6906-685-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-6906",
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2016-6906_685"
+   ]
+  },
+  {
+   "id": "cve-2016-7414-704-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-7414",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2016-7414_704"
+   ]
+  },
+  {
+   "id": "cve-2016-7527-711-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-7527",
+   "clear_rules": [
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-7527_711"
+   ]
+  },
+  {
+   "id": "cve-2016-8636-723-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-8636",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-8636_723"
+   ]
+  },
+  {
+   "id": "cve-2016-9777-861-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-9777",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-9777_861"
+   ]
+  },
+  {
+   "id": "cve-2016-9934-868-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-9934",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2016-9934_868"
+   ]
+  },
+  {
+   "id": "cve-2016-9934-869-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-9934",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2016-9934_869"
+   ]
+  },
+  {
+   "id": "cve-2016-9936-870-v1143",
+   "version": "1.143",
+   "cve": "CVE-2016-9936",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2016-9936_870"
+   ]
+  },
+  {
+   "id": "cve-2017-1000211-872-v1143",
+   "version": "1.143",
+   "cve": "CVE-2017-1000211",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2017-1000211_872"
+   ]
+  },
+  {
+   "id": "cve-2017-10671-883-v1143",
+   "version": "1.143",
+   "cve": "CVE-2017-10671",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2017-10671_883"
+   ]
+  },
+  {
+   "id": "cve-2017-10929-884-v1143",
+   "version": "1.143",
+   "cve": "CVE-2017-10929",
+   "clear_rules": [
+    "defuse-tainted-allocsize"
+   ],
+   "pairs": [
+    "CVE-2017-10929_884"
+   ]
+  },
+  {
+   "id": "cve-2017-11462-890-v1143",
+   "version": "1.143",
+   "cve": "CVE-2017-11462",
+   "clear_rules": [
+    "use-after-free"
+   ],
+   "pairs": [
+    "CVE-2017-11462_890"
+   ]
+  },
+  {
+   "id": "cve-2017-11664-896-v1143",
+   "version": "1.143",
+   "cve": "CVE-2017-11664",
+   "clear_rules": [
+    "parser-size-underflow"
+   ],
+   "pairs": [
+    "CVE-2017-11664_896"
+   ]
+  },
+  {
+   "id": "cve-2017-11721-899-v1143",
+   "version": "1.143",
+   "cve": "CVE-2017-11721",
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2017-11721_899"
+   ]
+  },
+  {
+   "id": "argc-ge-max-pack-args-v1144",
+   "version": "1.144",
+   "cve": "CVE-2016-4301",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2016-4301_571"
+   ]
+  },
+  {
+   "id": "rows-per-strip-tiffscanline-v1144",
+   "version": "1.144",
+   "cve": "CVE-2016-10053",
+   "clear_rules": [
+    "while-index-unbounded",
+    "div-by-zero"
+   ],
+   "pairs": [
+    "CVE-2016-10053_413"
+   ]
+  },
+  {
+   "id": "err-msg-svpvx-newsVpvf-v1144",
+   "version": "1.144",
+   "cve": "CVE-2016-1246",
+   "clear_rules": [
+    "oob-read",
+    "defuse-tainted-index"
+   ],
+   "pairs": [
+    "CVE-2016-1246_486"
+   ]
+  },
+  {
+   "id": "test-show-object-name-v1144",
+   "version": "1.144",
+   "cve": "CVE-2016-2315",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-2315_504",
+    "CVE-2016-2324_517"
+   ]
+  },
+  {
+   "id": "sshbuf-put-stringb-input-v1144",
+   "version": "1.144",
+   "cve": "CVE-2016-10012",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-10012_409"
+   ]
+  },
+  {
+   "id": "ssh-packet-set-postauth-v1144",
+   "version": "1.144",
+   "cve": "CVE-2016-10012",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-10012_411"
+   ]
+  },
+  {
+   "id": "cve-2016-10190-443-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10190",
+   "clear_rules": [
+    "defuse-tainted-read-len"
+   ],
+   "pairs": [
+    "CVE-2016-10190_443"
+   ]
+  },
+  {
+   "id": "cve-2016-10190-444-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10190",
+   "clear_rules": [
+    "defuse-tainted-read-len"
+   ],
+   "pairs": [
+    "CVE-2016-10190_444"
+   ]
+  },
+  {
+   "id": "cve-2016-10190-446-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10190",
+   "clear_rules": [
+    "defuse-tainted-read-len"
+   ],
+   "pairs": [
+    "CVE-2016-10190_446"
+   ]
+  },
+  {
+   "id": "cve-2016-10190-451-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10190",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2016-10190_451"
+   ]
+  },
+  {
+   "id": "cve-2016-10192-452-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10192",
+   "clear_rules": [
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2016-10192_452"
+   ]
+  },
+  {
+   "id": "cve-2016-10195-453-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10195",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2016-10195_453"
+   ]
+  },
+  {
+   "id": "cve-2016-10375-480-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10375",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2016-10375_480"
+   ]
+  },
+  {
+   "id": "cve-2016-10749-483-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10749",
+   "clear_rules": [
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-10749_483"
+   ]
+  },
+  {
+   "id": "cve-2016-10764-484-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10764",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-10764_484"
+   ]
+  },
+  {
+   "id": "cve-2016-2315-495-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-2315",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2016-2315_495"
+   ]
+  },
+  {
+   "id": "cve-2016-10012-410-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10012",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-10012_410"
+   ]
+  },
+  {
+   "id": "cve-2016-10150-431-v1145",
+   "version": "1.145",
+   "cve": "CVE-2016-10150",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2016-10150_431"
+   ]
+  },
+  {
+   "id": "snprintf-tp-fw-ver-sizeof-v1146",
+   "version": "1.146",
+   "cve": "CVE-2013-1929",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2013-1929_118"
+   ]
+  },
+  {
+   "id": "strlen-s1-memcpy-s2-v1146",
+   "version": "1.146",
+   "cve": "CVE-2016-2315",
+   "clear_rules": [
+    "memcpy-var-len-unbounded",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize"
+   ],
+   "pairs": [
+    "CVE-2016-2315_493"
+   ]
+  },
+  {
+   "id": "strlen-s-pool-alloc-memcpy-v1146",
+   "version": "1.146",
+   "cve": "CVE-2016-2315",
+   "clear_rules": [
+    "memcpy-var-len-unbounded",
+    "defuse-tainted-allocsize"
+   ],
+   "pairs": [
+    "CVE-2016-2315_494"
+   ]
+  },
+  {
+   "id": "cve-2011-1588-9-v1147",
+   "version": "1.147",
+   "cve": "CVE-2011-1588",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2011-1588_9"
+   ]
+  },
+  {
+   "id": "cve-2011-4098-32-v1147",
+   "version": "1.147",
+   "cve": "CVE-2011-4098",
+   "clear_rules": [
+    "div-by-zero"
+   ],
+   "pairs": [
+    "CVE-2011-4098_32"
+   ]
+  },
+  {
+   "id": "cve-2011-3359-30-v1147",
+   "version": "1.147",
+   "cve": "CVE-2011-3359",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2011-3359_30"
+   ]
+  },
+  {
+   "id": "cve-2012-1176-41-v1147",
+   "version": "1.147",
+   "cve": "CVE-2012-1176",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2012-1176_41"
+   ]
+  },
+  {
+   "id": "cve-2012-6701-101-v1147",
+   "version": "1.147",
+   "cve": "CVE-2012-6701",
+   "clear_rules": [
+    "pointer-len-copy-unbounded"
+   ],
+   "pairs": [
+    "CVE-2012-6701_101"
+   ]
+  },
+  {
+   "id": "cve-2013-1773-114-v1147",
+   "version": "1.147",
+   "cve": "CVE-2013-1773",
+   "clear_rules": [
+    "off-by-one-loop"
+   ],
+   "pairs": [
+    "CVE-2013-1773_114"
+   ]
+  },
+  {
+   "id": "cve-2013-2127-119-v1147",
+   "version": "1.147",
+   "cve": "CVE-2013-2127",
+   "clear_rules": [
+    "image-dim-mul-overflow"
+   ],
+   "pairs": [
+    "CVE-2013-2127_119"
+   ]
+  },
+  {
+   "id": "cve-2013-4512-149-v1147",
+   "version": "1.147",
+   "cve": "CVE-2013-4512",
+   "clear_rules": [
+    "defuse-tainted-read-len"
+   ],
+   "pairs": [
+    "CVE-2013-4512_149"
+   ]
+  },
+  {
+   "id": "cve-2012-2119-48-v1147",
+   "version": "1.147",
+   "cve": "CVE-2012-2119",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2012-2119_48"
+   ]
+  },
+  {
+   "id": "cve-2012-2127-49-v1147",
+   "version": "1.147",
+   "cve": "CVE-2012-2127",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2012-2127_49"
+   ]
+  },
+  {
+   "id": "cve-2012-3364-55-v1147",
+   "version": "1.147",
+   "cve": "CVE-2012-3364",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2012-3364_55"
+   ]
+  },
+  {
+   "id": "cve-2013-2220-123-v1147",
+   "version": "1.147",
+   "cve": "CVE-2013-2220",
+   "clear_rules": [
+    "php-zend-len-reuse"
+   ],
+   "pairs": [
+    "CVE-2013-2220_123"
+   ]
+  },
+  {
+   "id": "cve-2014-0238-186-v1147",
+   "version": "1.147",
+   "cve": "CVE-2014-0238",
+   "clear_rules": [
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2014-0238_186"
+   ]
+  },
+  {
+   "id": "cve-2014-3183-193-v1147",
+   "version": "1.147",
+   "cve": "CVE-2014-3183",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2014-3183_193"
+   ]
+  },
+  {
+   "id": "cve-2014-3597-201-v1147",
+   "version": "1.147",
+   "cve": "CVE-2014-3597",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2014-3597_201"
+   ]
+  },
+  {
+   "id": "cve-2014-5353-224-v1147",
+   "version": "1.147",
+   "cve": "CVE-2014-5353",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2014-5353_224"
+   ]
+  },
+  {
+   "id": "cve-2014-9140-254-v1147",
+   "version": "1.147",
+   "cve": "CVE-2014-9140",
+   "clear_rules": [
+    "defuse-tainted-allocsize"
+   ],
+   "pairs": [
+    "CVE-2014-9140_254"
+   ]
+  },
+  {
+   "id": "cve-2013-4387-147-v1147",
+   "version": "1.147",
+   "cve": "CVE-2013-4387",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2013-4387_147"
+   ]
+  },
+  {
+   "id": "cve-2014-0069-179-v1147",
+   "version": "1.147",
+   "cve": "CVE-2014-0069",
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2014-0069_179"
+   ]
+  },
+  {
+   "id": "cve-2015-2695-312-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-2695",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2015-2695_312"
+   ]
+  },
+  {
+   "id": "cve-2015-3905-335-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-3905",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2015-3905_335"
+   ]
+  },
+  {
+   "id": "cve-2015-3905-336-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-3905",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2015-3905_336"
+   ]
+  },
+  {
+   "id": "cve-2015-4002-340-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-4002",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2015-4002_340"
+   ]
+  },
+  {
+   "id": "cve-2015-4036-341-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-4036",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2015-4036_341"
+   ]
+  },
+  {
+   "id": "cve-2015-4590-344-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-4590",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2015-4590_344"
+   ]
+  },
+  {
+   "id": "cve-2015-5707-358-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-5707",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2015-5707_358"
+   ]
+  },
+  {
+   "id": "cve-2015-7513-361-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-7513",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2015-7513_361"
+   ]
+  },
+  {
+   "id": "cve-2015-8617-369-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-8617",
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": [
+    "CVE-2015-8617_369"
+   ]
+  },
+  {
+   "id": "cve-2015-8787-376-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-8787",
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2015-8787_376"
+   ]
+  },
+  {
+   "id": "cve-2015-8869-390-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-8869",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2015-8869_390"
+   ]
+  },
+  {
+   "id": "cve-2015-9542-406-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-9542",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2015-9542_406"
+   ]
+  },
+  {
+   "id": "cve-2015-0206-281-v1147",
+   "version": "1.147",
+   "cve": "CVE-2015-0206",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2015-0206_281"
+   ]
+  },
+  {
+   "id": "unlikely-count-gt-uio-maxiov-v1148",
+   "version": "1.148",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "for-limit-unbounded-index",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "length-plus-desc-gt-wmaxcommand-v1148",
+   "version": "1.148",
+   "cve": null,
+   "clear_rules": [
+    "oob-write",
+    "oob-read",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "sst-len-lt-size-t-id-v1148",
+   "version": "1.148",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "new-buffer-av-fast-realloc-v1148",
+   "version": "1.148",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-malloc-deref",
+    "null-deref",
+    "unchecked-param-deref",
+    "oob-write",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "jp2-box-create0-and-get-v1148",
+   "version": "1.148",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-malloc-deref",
+    "null-deref",
+    "unchecked-param-deref",
+    "memory-leak",
+    "jp2-box-get-no-create0"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "security-decrypt-s-p-length-rdp-v1148",
+   "version": "1.148",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "null-deref",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "count-gt-max-skb-frags-v1148",
+   "version": "1.148",
+   "cve": null,
+   "clear_rules": [
+    "oob-write",
+    "oob-read",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "if-not-indir-brace-v1148",
+   "version": "1.148",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "unchecked-param-deref",
+    "oob-read"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "dmax-lt-val-assign-v1148",
+   "version": "1.148",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "for-limit-unbounded-index",
+    "div-by-zero"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "estrndup-php-url-decode-v1148",
+   "version": "1.148",
+   "cve": "CVE-2012-0807",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "signed-length-bypass",
+    "uninit-var-use"
+   ],
+   "pairs": [
+    "CVE-2012-0807_37"
+   ]
+  },
+  {
+   "id": "cdf-short-sec-size-pos-len-v1148",
+   "version": "1.148",
+   "cve": "CVE-2012-1571",
+   "clear_rules": [
+    "defuse-tainted-copy"
+   ],
+   "pairs": [
+    "CVE-2012-1571_43",
+    "CVE-2014-0207_182"
+   ]
+  },
+  {
+   "id": "src-end-zsize-and-src-ge-v1148",
+   "version": "1.148",
+   "cve": "CVE-2013-4264",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": [
+    "CVE-2013-4264_143"
+   ]
+  },
+  {
+   "id": "dtls1-buffer-record-lt0-v1148",
+   "version": "1.148",
+   "cve": "CVE-2015-0206",
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "for-limit-unbounded-index",
+    "signed-length-bypass"
+   ],
+   "pairs": [
+    "CVE-2015-0206_280"
+   ]
+  },
+  {
+   "id": "pflac-frame-null-and-flac-decoder-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "flac-read-loop-frame-not-nulled",
+    "null-deref",
+    "unchecked-param-deref",
+    "flac-remain-mod-channels-missing"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "endp-buffer-len-plus-to-copy-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "dnp3-no-pkt-length-guard",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "oob-write",
+    "oob-read",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "unlikely-len-plus-frameoffset-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "loff-t-max-chunk-size-uint-max-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "int-underflow-arith"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "if-not-siz-goto-shortbuf-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-index",
+    "tainted-index",
+    "for-limit-unbounded-index",
+    "while-index-unbounded",
+    "unchecked-malloc-deref",
+    "unchecked-param-deref",
+    "memcpy-var-len-unbounded",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "width-height-lt-ts-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-index",
+    "tainted-index",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "int-overflow-alloc",
+    "div-by-zero",
+    "off-by-one-loop",
+    "for-limit-unbounded-index",
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "len-lt-maxwordlen-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "oob-write",
+    "oob-read",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "uninit-var-use"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "mutt-b64-decode-request-buf-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "oob-write",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "sscanf-unbounded",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "unlikely-not-buffer-zeronew-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "unchecked-param-deref",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "used-address-and-msg-name-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "unchecked-param-deref",
+    "oob-write",
+    "alloca-escape"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "not-thresholds-primary-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "unchecked-param-deref",
+    "oob-write",
+    "oob-read"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "regset-core-note-type-and-get-v1149",
+   "version": "1.149",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "unchecked-param-deref",
+    "oob-read"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-01-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-02-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-03-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-04-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-05-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "err-ptr-deref",
+    "unchecked-param-deref",
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-06-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "nla-nested-no-len-check",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-07-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "nla-nested-no-len-check",
+    "unchecked-param-deref",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-08-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-09-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-10-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "null-deref",
+    "unchecked-malloc-deref",
+    "kmalloc-no-init"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-11-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-12-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-13-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-14-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "null-deref",
+    "sscanf-unbounded"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-15-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "tainted-index",
+    "for-limit-unbounded-index",
+    "oob-read",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-16-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "tainted-index",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-17-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-18-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-19-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-20-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "defuse-tainted-read-len",
+    "tainted-read-len",
+    "kmalloc-no-init",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-21-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-22-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "div-by-zero"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-23-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-24-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "realloc2-mul-no-overflow"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-25-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-26-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-27-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "fixed-array-index-unbounded",
+    "oob-write",
+    "unchecked-malloc-deref",
+    "while-index-unbounded"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-28-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "defuse-tainted-index",
+    "tainted-index",
+    "null-deref",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-29-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "ghidra-oob-write",
+    "oob-write",
+    "oob-read"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-30-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "unchecked-malloc-deref",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-31-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-32-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "while-index-unbounded"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-33-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "strncpy-no-null-term"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-34-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-35-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-36-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "memory-leak"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-37-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "tainted-index",
+    "for-limit-unbounded-index",
+    "int-underflow-arith"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-38-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v198-39-v1150",
+   "version": "1.150",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-01-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-02-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-read-len",
+    "tainted-read-len",
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-03-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "signed-length-bypass"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-04-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "tainted-index",
+    "defuse-tainted-read-len",
+    "tainted-read-len",
+    "oob-read",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-05-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-06-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-07-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "while-index-unbounded",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-08-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-09-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-10-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "null-deref",
+    "parser-size-underflow",
+    "unchecked-malloc-deref",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-11-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "off-by-one-loop",
+    "oob-read",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-12-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-13-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-14-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "memory-leak",
+    "signed-length-bypass"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-15-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-16-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-17-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "oob-read",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-18-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-19-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "memcpy-var-len-unbounded"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-20-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "kzalloc-mul-no-kcalloc"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-21-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "bytestream-no-left-check",
+    "for-limit-unbounded-index",
+    "wrong-struct-field"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-22-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "off-by-one-loop",
+    "oob-read",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-23-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v197-24-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "tainted-index",
+    "for-limit-unbounded-index",
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-01-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "while-index-unbounded"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-02-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "err-ptr-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-03-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-04-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "while-index-unbounded",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-05-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-06-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "err-ptr-deref",
+    "defuse-tainted-read-len",
+    "tainted-read-len",
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-07-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-08-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-09-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-malloc-deref",
+    "int-overflow-alloc",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-10-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-11-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-12-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "while-index-unbounded"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-13-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-14-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-15-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v196-16-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "oob-write",
+    "off-by-one-loop"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v195-01-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "oob-write",
+    "oob-read",
+    "for-limit-unbounded-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v195-02-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "int-overflow-alloc",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v195-03-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "oob-write",
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v195-04-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v195-05-v1151",
+   "version": "1.151",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v194-01-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "for-limit-unbounded-index",
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v194-02-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "div-by-zero",
+    "for-limit-unbounded-index",
+    "oob-read",
+    "strncpy-no-null-term",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v194-03-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "err-ptr-deref",
+    "unchecked-param-deref",
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v194-04-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-index",
+    "tainted-index",
+    "int-overflow-alloc",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v194-05-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "tainted-index",
+    "oob-write",
+    "oob-read",
+    "off-by-one-loop"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v194-06-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "oob-read",
+    "oob-write",
+    "while-index-unbounded",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v194-07-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "defuse-tainted-index",
+    "tainted-index",
+    "oob-read",
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v194-08-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "oob-read",
+    "oob-write",
+    "off-by-one-loop"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v194-09-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "err-ptr-deref",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v193-01-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v193-02-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "div-by-zero",
+    "oob-read",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v193-03-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v193-04-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "uninit-var-use"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v193-05-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "uninit-var-use"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v193-06-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-01-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "oob-write",
+    "oob-read"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-02-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-03-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-04-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "oob-write",
+    "oob-read"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-05-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-06-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "err-ptr-deref",
+    "unchecked-param-deref",
+    "null-deref",
+    "kmalloc-no-init",
+    "defuse-tainted-read-len"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-07-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "err-ptr-deref",
+    "unchecked-param-deref",
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-08-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "oob-read"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-09-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-10-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "for-limit-unbounded-index",
+    "unchecked-malloc-deref",
+    "use-after-free"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-11-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-12-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "oob-write",
+    "oob-read",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v192-13-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v191-01-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v191-02-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v191-03-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v191-04-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "int-overflow-alloc",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v191-05-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "while-index-unbounded",
+    "for-limit-unbounded-index",
+    "pickle-memo-ssize-overflow"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v191-06-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "while-index-unbounded"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v191-07-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v191-08-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "ghidra-oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-01-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-02-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "div-by-zero",
+    "defuse-tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-03-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "defuse-tainted-allocsize",
+    "defuse-tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-04-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "off-by-one-loop"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-05-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "div-by-zero",
+    "oob-read",
+    "defuse-tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-06-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "oob-write",
+    "off-by-one-loop"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-07-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "oob-read"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-08-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "defuse-tainted-index",
+    "tainted-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-09-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v190-10-v1152",
+   "version": "1.152",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v189-01-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v189-02-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v189-03-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v189-04-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "div-by-zero",
+    "defuse-tainted-index",
+    "defuse-tainted-copy",
+    "oob-read",
+    "off-by-one-loop"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v189-05-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "for-limit-unbounded-index",
+    "oob-read",
+    "uninit-var-use",
+    "unchecked-malloc-deref",
+    "defuse-tainted-allocsize",
+    "tainted-allocsize"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v189-06-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "null-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v189-07-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v189-08-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "defuse-tainted-index",
+    "oob-write"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v188-01-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "defuse-tainted-index",
+    "for-limit-unbounded-index",
+    "int-overflow-arith",
+    "int-underflow-arith",
+    "null-deref",
+    "oob-write",
+    "oob-read"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v188-02-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v188-03-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "uninit-var-use",
+    "oob-read",
+    "oob-write",
+    "defuse-tainted-copy",
+    "tainted-copy"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v188-04-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "div-by-zero",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v188-05-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "div-by-zero"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v188-06-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "memcpy-var-len-unbounded",
+    "oob-read",
+    "oob-write",
+    "uninit-var-use"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v187-01-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "div-by-zero",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v187-02-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v187-03-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "int-overflow-alloc",
+    "int-overflow-arith",
+    "for-limit-unbounded-index",
+    "unchecked-param-deref",
+    "div-by-zero"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v187-04-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "oob-write",
+    "off-by-one-loop"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v187-05-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v187-06-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v186-01-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v186-02-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v186-03-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "oob-read",
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v186-04-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "defuse-tainted-allocsize"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v186-05-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "for-limit-unbounded-index",
+    "div-by-zero",
+    "unchecked-malloc-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v186-06-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "memcpy-var-len-unbounded"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v185-02-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref",
+    "err-ptr-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v185-03-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "unchecked-param-deref"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v185-04-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "null-deref",
+    "while-index-unbounded"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v185-05-v1153",
+   "version": "1.153",
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "tainted-copy",
+    "oob-read",
+    "oob-write",
+    "fixed-stack-fgetc-no-grow",
+    "unchecked-malloc-deref",
+    "memory-leak"
+   ],
+   "pairs": null
+  },
+  {
+   "id": "v1160-b64-malloc-len-plus1",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-allocsize",
+    "defuse-tainted-copy",
+    "defuse-tainted-index",
+    "div-by-zero",
+    "memcpy-var-len-unbounded",
+    "signed-length-bypass"
+   ],
+   "pairs": [
+    "CVE-2014-9630_256"
+   ]
+  },
+  {
+   "id": "v1160-iw-channelinfo-default-ci-out",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "div-by-zero",
+    "for-limit-unbounded-index",
+    "oob-read",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-9203_1344"
+   ]
+  },
+  {
+   "id": "v1160-argreg-gt-regsz",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "for-limit-unbounded-index",
+    "uninit-var-use",
+    "while-index-unbounded"
+   ],
+   "pairs": [
+    "CVE-2017-6319_1211"
+   ]
+  },
+  {
+   "id": "v1160-attr-code-attr-code-guard",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "check-after-use",
+    "defuse-tainted-allocsize",
+    "signed-length-bypass"
+   ],
+   "pairs": [
+    "CVE-2018-14017_1493"
+   ]
+  },
+  {
+   "id": "v1160-jpeg-calc-output-dimensions",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "div-by-zero",
+    "for-limit-unbounded-index",
+    "null-deref",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2017-8358_1335"
+   ]
+  },
+  {
+   "id": "v1163-jas-buf-jpg-magiclen",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-9557_843"
+   ]
+  },
+  {
+   "id": "v1163-jas-buf-mif-magiclen",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-9557_844"
+   ]
+  },
+  {
+   "id": "v1163-jas-buf-pgx-magiclen",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-9557_847"
+   ]
+  },
+  {
+   "id": "v1163-jas-buf-ras-magiclen",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-index",
+    "oob-read"
+   ],
+   "pairs": [
+    "CVE-2016-9557_849"
+   ]
+  },
+  {
+   "id": "v1163-baud-min-461550",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "kmalloc-no-init",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-18360_1142"
+   ]
+  },
+  {
+   "id": "v1163-fscrypt-get-encryption-info-dir",
+   "version": null,
+   "cve": null,
+   "clear_rules": [
+    "defuse-tainted-copy",
+    "unchecked-param-deref"
+   ],
+   "pairs": [
+    "CVE-2017-7374_1260"
+   ]
+  }
+ ]
+}

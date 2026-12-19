@@ -1,0 +1,854 @@
+[
+ {
+  "cve": "CVE-2019-20386",
+  "cwe": "CWE-401",
+  "method": "button_open",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20387",
+  "cwe": "CWE-125",
+  "method": "repodata_schema2id",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20628",
+  "cwe": "CWE-416",
+  "method": "gf_m2ts_process_pmt",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20628",
+  "cwe": "CWE-416",
+  "method": "gf_m2ts_process_pat",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20629",
+  "cwe": "CWE-125",
+  "method": "gf_m2ts_process_pmt",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20630",
+  "cwe": "CWE-125",
+  "method": "gf_m2ts_process_pmt",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20636",
+  "cwe": "CWE-787",
+  "method": "input_default_setkeycode",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20636",
+  "cwe": "CWE-787",
+  "method": "input_set_keycode",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20791",
+  "cwe": "CWE-787",
+  "method": "ot::MeshCoP::Commissioner::AddJoiner",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20791",
+  "cwe": "CWE-787",
+  "method": "ot::MeshCoP::Commissioner::GeneratePskc",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20791",
+  "cwe": "CWE-787",
+  "method": "ot::MeshCoP::Commissioner::GeneratePskc",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20805",
+  "cwe": "CWE-190",
+  "method": "PackLinuxElf32::calls_crt1",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20805",
+  "cwe": "CWE-190",
+  "method": "PackLinuxElf32::elf_find_dynamic",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20805",
+  "cwe": "CWE-190",
+  "method": "PackLinuxElf32::invert_pt_dynamic",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20805",
+  "cwe": "CWE-190",
+  "method": "PackLinuxElf64::calls_crt1",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20805",
+  "cwe": "CWE-190",
+  "method": "PackLinuxElf64::elf_find_dynamic",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20806",
+  "cwe": "CWE-476",
+  "method": "tw5864_handle_frame",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20840",
+  "cwe": "CWE-787",
+  "method": "hybiReadAndDecode",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20892",
+  "cwe": "CWE-415",
+  "method": "_clone_pdu_header",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20892",
+  "cwe": "CWE-415",
+  "method": "usm_free_usmStateReference",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20892",
+  "cwe": "CWE-415",
+  "method": "usm_malloc_usmStateReference",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20915",
+  "cwe": "CWE-125",
+  "method": "bit_write_MC",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20915",
+  "cwe": "CWE-125",
+  "method": "bit_write_UMC",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-20918",
+  "cwe": "CWE-416",
+  "method": "SilenceMessage::SilenceMessage",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2019-25048",
+  "cwe": "CWE-125",
+  "method": "pthread_mutex_init",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2019-25048",
+  "cwe": "CWE-125",
+  "method": "pthread_mutex_lock",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2019-25048",
+  "cwe": "CWE-125",
+  "method": "pthread_mutex_unlock",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2019-25049",
+  "cwe": "CWE-125",
+  "method": "pthread_mutex_init",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2019-25049",
+  "cwe": "CWE-125",
+  "method": "pthread_mutex_lock",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2019-25049",
+  "cwe": "CWE-125",
+  "method": "pthread_mutex_unlock",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2019-25050",
+  "cwe": "CWE-787",
+  "method": "nccfdriver::attrf",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2019-25051",
+  "cwe": "CWE-787",
+  "method": "acommon::ObjStack::alloc_bottom",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2019-25051",
+  "cwe": "CWE-787",
+  "method": "acommon::ObjStack::alloc_top",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2019-25078",
+  "cwe": "CWE-120",
+  "method": "pacparser_find_proxy",
+  "year": 2022
+ },
+ {
+  "cve": "CVE-2019-25085",
+  "cwe": "CWE-416",
+  "method": "gvdb_table_write_contents_async",
+  "year": 2022
+ },
+ {
+  "cve": "CVE-2020-10232",
+  "cwe": "CWE-787",
+  "method": "yaffsfs_istat",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-10378",
+  "cwe": "CWE-125",
+  "method": "ImagingPcxDecode",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-10531",
+  "cwe": "CWE-787",
+  "method": "UnicodeString::doAppend",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11042",
+  "cwe": "CWE-125",
+  "method": "update_read_icon_info",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11048",
+  "cwe": "CWE-125",
+  "method": "rdp_read_flow_control_pdu",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11048",
+  "cwe": "CWE-125",
+  "method": "rdp_read_share_control_header",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11087",
+  "cwe": "CWE-125",
+  "method": "ntlm_read_AuthenticateMessage",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11096",
+  "cwe": "CWE-125",
+  "method": "update_read_brush",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11096",
+  "cwe": "CWE-125",
+  "method": "update_read_cache_bitmap_v2_order",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11096",
+  "cwe": "CWE-125",
+  "method": "update_read_cache_bitmap_v3_order",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11096",
+  "cwe": "CWE-125",
+  "method": "update_read_cache_brush_order",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11096",
+  "cwe": "CWE-125",
+  "method": "update_write_brush",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11096",
+  "cwe": "CWE-125",
+  "method": "update_write_cache_bitmap_v2_order",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11096",
+  "cwe": "CWE-125",
+  "method": "update_write_cache_bitmap_v3_order",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11096",
+  "cwe": "CWE-125",
+  "method": "update_write_cache_brush_order",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11098",
+  "cwe": "CWE-125",
+  "method": "glyph_cache_put",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11565",
+  "cwe": "CWE-787",
+  "method": "mpol_parse_str",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11668",
+  "cwe": "CWE-476",
+  "method": "sd_isoc_init",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-11810",
+  "cwe": "CWE-362",
+  "method": "multi_process_incoming_link",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "__mptctl_ioctl",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "compat_mpt_command",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "compat_mptfwxfer_ioctl",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_do_fw_download",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_do_mpt_command",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_do_reset",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_eventenable",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_eventquery",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_eventreport",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_fw_download",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_getiocinfo",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_gettargetinfo",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_hp_hostinfo",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_hp_targetinfo",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_mpt_command",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_readtest",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-12652",
+  "cwe": "CWE-362",
+  "method": "mptctl_replace_fw",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-13111",
+  "cwe": "CWE-787",
+  "method": "ChunkedDecode",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-13111",
+  "cwe": "CWE-787",
+  "method": "SockParse",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-13790",
+  "cwe": "CWE-125",
+  "method": "start_input_ppm",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-14147",
+  "cwe": "CWE-787",
+  "method": "controloptions",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-14147",
+  "cwe": "CWE-787",
+  "method": "getnum",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-14147",
+  "cwe": "CWE-787",
+  "method": "optsize",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-14396",
+  "cwe": "CWE-476",
+  "method": "open_ssl_connection",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-14401",
+  "cwe": "CWE-190",
+  "method": "rfbScaledScreenUpdateRect",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15007",
+  "cwe": "CWE-120",
+  "method": "M_LoadDefaults",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15212",
+  "cwe": "CWE-787",
+  "method": "tflite::ops::builtin::segment_sum::ResizeOutputTensor",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15214",
+  "cwe": "CWE-787",
+  "method": "tflite::ops::builtin::segment_sum::ResizeOutputTensor",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15471",
+  "cwe": "CWE-125",
+  "method": "ndpi_parse_packet_line_info",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15472",
+  "cwe": "CWE-125",
+  "method": "printFlow",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15472",
+  "cwe": "CWE-125",
+  "method": "ndpi_search_h323",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15473",
+  "cwe": "CWE-125",
+  "method": "ndpi_search_openvpn",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15474",
+  "cwe": "CWE-787",
+  "method": "processCertificateElements",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15476",
+  "cwe": "CWE-125",
+  "method": "ndpi_search_oracle",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15889",
+  "cwe": "CWE-125",
+  "method": "youngcollection",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-15900",
+  "cwe": "CWE-787",
+  "method": "search_impl",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-16587",
+  "cwe": "CWE-787",
+  "method": "MultiPartInputFile::Data::chunkOffsetReconstruction",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-16588",
+  "cwe": "CWE-476",
+  "method": "generatePreview",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-1763",
+  "cwe": "CWE-125",
+  "method": "process_packet_tail",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-1893",
+  "cwe": "CWE-125",
+  "method": "HPHP::SimpleParser::TryParse",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-1912",
+  "cwe": "CWE-125",
+  "method": "hermes::irgen::ESTreeIRGen::genGeneratorFunction",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-1912",
+  "cwe": "CWE-125",
+  "method": "hermes::irgen::ESTreeIRGen::doLazyFunction",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-1915",
+  "cwe": "CWE-125",
+  "method": "hermes::vm::JSObject::putComputedWithReceiver_RJS",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::MemoProfiler::writeStats",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::HHVM_FUNCTION",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::set_sockaddr",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::MemFile::readImpl",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::MemFile::seek",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::php_openssl_config_check_syntax",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::logToUSDT",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::serialize_impl",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::string_crypt",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::HHVM_FUNCTION",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::StringData::setSize",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::StringData::size",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::xbuf_format_converter",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::String::length",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::String::setSize",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-1918",
+  "cwe": "CWE-125",
+  "method": "HPHP::String::size",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-19481",
+  "cwe": "CWE-125",
+  "method": "gf_m2ts_process_pmt",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-19860",
+  "cwe": "CWE-125",
+  "method": "ldns_rr_new_frm_str_internal",
+  "year": 2022
+ },
+ {
+  "cve": "CVE-2020-20740",
+  "cwe": "CWE-787",
+  "method": "pdf_get_version",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-20740",
+  "cwe": "CWE-787",
+  "method": "pdf_is_pdf",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-21050",
+  "cwe": "CWE-787",
+  "method": "gif_process_raster",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-23914",
+  "cwe": "CWE-476",
+  "method": "peg::LiteralString::LiteralString",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-23915",
+  "cwe": "CWE-125",
+  "method": "peg::codepoint_length",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-23928",
+  "cwe": "CWE-125",
+  "method": "abst_box_read",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-23930",
+  "cwe": "CWE-476",
+  "method": "nhmldump_send_header",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-23930",
+  "cwe": "CWE-476",
+  "method": "mp4boxMain",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-23931",
+  "cwe": "CWE-125",
+  "method": "abst_box_read",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-24369",
+  "cwe": "CWE-476",
+  "method": "changedline",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-24870",
+  "cwe": "CWE-787",
+  "method": "LibRaw::identify_process_dng_fields",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-25427",
+  "cwe": "CWE-476",
+  "method": "gf_isom_box_parse_ex",
+  "year": 2022
+ },
+ {
+  "cve": "CVE-2020-26208",
+  "cwe": "CWE-787",
+  "method": "ReadJpegSections",
+  "year": 2022
+ },
+ {
+  "cve": "CVE-2020-26208",
+  "cwe": "CWE-787",
+  "method": "ReplaceThumbnail",
+  "year": 2022
+ },
+ {
+  "cve": "CVE-2020-26269",
+  "cwe": "CWE-125",
+  "method": "tensorflow::internal::GetMatchingPaths",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-26570",
+  "cwe": "CWE-787",
+  "method": "sc_oberthur_read_file",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-27675",
+  "cwe": "CWE-362",
+  "method": "clear_evtchn_to_irq_row",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-27675",
+  "cwe": "CWE-362",
+  "method": "evtchn_from_irq",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-27675",
+  "cwe": "CWE-362",
+  "method": "get_evtchn_to_irq",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-27675",
+  "cwe": "CWE-362",
+  "method": "set_evtchn_to_irq",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-27764",
+  "cwe": "CWE-190",
+  "method": "ApplyEvaluateOperator",
+  "year": 2020
+ },
+ {
+  "cve": "CVE-2020-27788",
+  "cwe": "CWE-125",
+  "method": "PackLinuxElf32::canPack",
+  "year": 2022
+ },
+ {
+  "cve": "CVE-2020-27788",
+  "cwe": "CWE-125",
+  "method": "PackLinuxElf64::canPack",
+  "year": 2022
+ },
+ {
+  "cve": "CVE-2020-27794",
+  "cwe": "CWE-415",
+  "method": "r_core_fini",
+  "year": 2022
+ },
+ {
+  "cve": "CVE-2020-27829",
+  "cwe": "CWE-122",
+  "method": "ReadTIFFImage",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-28248",
+  "cwe": "CWE-787",
+  "method": "PngImg::InitStorage_",
+  "year": 2021
+ },
+ {
+  "cve": "CVE-2020-35533",
+  "cwe": "CWE-125",
+  "method": "LibRaw::ljpeg_start",
+  "year": 2022
+ }
+]

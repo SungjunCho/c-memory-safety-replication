@@ -1,0 +1,771 @@
+{
+ "meta": {
+  "bootstrap": "CVE-cluster within cohort, B=2000, seed=42",
+  "window": "+-1 line",
+  "null": "line-uniform within the same vulnerable function",
+  "status": "exploratory / post hoc (BENCH2_PROTOCOL_v0.4)",
+  "note": "test_TP_subset is nested in test_T; do not pool"
+ },
+ "dev": {
+  "mvam_v1164": {
+   "all": {
+    "pairs": 1225,
+    "cves": 654,
+    "V_findings": 2563,
+    "V_matched": 673,
+    "V_functions_without_findings": 259,
+    "V_functions_with_findings": 966,
+    "V_functions_with_matched_finding": 504,
+    "pure_insertion_pairs": 0,
+    "B_findings": 437,
+    "B_unmatched": 378,
+    "point": {
+     "warning_match_rate": 0.2626,
+     "null_match_rate": 0.1302,
+     "excess_over_null": 0.1323,
+     "fn_match_rate_among_warned": 0.5217,
+     "fn_match_rate_all": 0.4114,
+     "B_unmatch_rate": 0.865
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.2152,
+      0.3107
+     ],
+     "null_match_rate": [
+      0.1079,
+      0.1528
+     ],
+     "excess_over_null": [
+      0.099,
+      0.1663
+     ],
+     "fn_match_rate_among_warned": [
+      0.4725,
+      0.5657
+     ],
+     "fn_match_rate_all": [
+      0.3707,
+      0.4514
+     ],
+     "B_unmatch_rate": [
+      0.809,
+      0.9096
+     ]
+    }
+   }
+  },
+  "cppcheck": {
+   "all": {
+    "pairs": 1225,
+    "cves": 654,
+    "V_findings": 50,
+    "V_matched": 12,
+    "V_functions_without_findings": 1202,
+    "V_functions_with_findings": 23,
+    "V_functions_with_matched_finding": 8,
+    "pure_insertion_pairs": 0,
+    "B_findings": 41,
+    "B_unmatched": 39,
+    "point": {
+     "warning_match_rate": 0.24,
+     "null_match_rate": 0.0998,
+     "excess_over_null": 0.1402,
+     "fn_match_rate_among_warned": 0.3478,
+     "fn_match_rate_all": 0.0065,
+     "B_unmatch_rate": 0.9512
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.04,
+      0.5588
+     ],
+     "null_match_rate": [
+      0.0516,
+      0.1614
+     ],
+     "excess_over_null": [
+      -0.0406,
+      0.408
+     ],
+     "fn_match_rate_among_warned": [
+      0.0769,
+      0.6429
+     ],
+     "fn_match_rate_all": [
+      0.0009,
+      0.0148
+     ],
+     "B_unmatch_rate": [
+      0.8214,
+      1.0
+     ]
+    }
+   }
+  },
+  "flawfinder": {
+   "all": {
+    "pairs": 1225,
+    "cves": 654,
+    "V_findings": 723,
+    "V_matched": 160,
+    "V_functions_without_findings": 994,
+    "V_functions_with_findings": 231,
+    "V_functions_with_matched_finding": 72,
+    "pure_insertion_pairs": 0,
+    "B_findings": 650,
+    "B_unmatched": 558,
+    "point": {
+     "warning_match_rate": 0.2213,
+     "null_match_rate": 0.12,
+     "excess_over_null": 0.1013,
+     "fn_match_rate_among_warned": 0.3117,
+     "fn_match_rate_all": 0.0588,
+     "B_unmatch_rate": 0.8585
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.1191,
+      0.3529
+     ],
+     "null_match_rate": [
+      0.0739,
+      0.1757
+     ],
+     "excess_over_null": [
+      0.0379,
+      0.1782
+     ],
+     "fn_match_rate_among_warned": [
+      0.2414,
+      0.3837
+     ],
+     "fn_match_rate_all": [
+      0.0431,
+      0.0769
+     ],
+     "B_unmatch_rate": [
+      0.8036,
+      0.9007
+     ]
+    }
+   }
+  },
+  "semgrep": {
+   "all": {
+    "pairs": 1225,
+    "cves": 654,
+    "V_findings": 861,
+    "V_matched": 123,
+    "V_functions_without_findings": 936,
+    "V_functions_with_findings": 289,
+    "V_functions_with_matched_finding": 74,
+    "pure_insertion_pairs": 0,
+    "B_findings": 827,
+    "B_unmatched": 734,
+    "point": {
+     "warning_match_rate": 0.1429,
+     "null_match_rate": 0.0846,
+     "excess_over_null": 0.0583,
+     "fn_match_rate_among_warned": 0.2561,
+     "fn_match_rate_all": 0.0604,
+     "B_unmatch_rate": 0.8875
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0854,
+      0.2119
+     ],
+     "null_match_rate": [
+      0.0632,
+      0.1117
+     ],
+     "excess_over_null": [
+      0.014,
+      0.1092
+     ],
+     "fn_match_rate_among_warned": [
+      0.1799,
+      0.3442
+     ],
+     "fn_match_rate_all": [
+      0.0397,
+      0.0876
+     ],
+     "B_unmatch_rate": [
+      0.8398,
+      0.9296
+     ]
+    }
+   }
+  }
+ },
+ "val": {
+  "mvam_v1164": {
+   "all": {
+    "pairs": 1031,
+    "cves": 302,
+    "V_findings": 1605,
+    "V_matched": 255,
+    "V_functions_without_findings": 599,
+    "V_functions_with_findings": 432,
+    "V_functions_with_matched_finding": 123,
+    "pure_insertion_pairs": 1,
+    "B_findings": 1753,
+    "B_unmatched": 1439,
+    "point": {
+     "warning_match_rate": 0.1589,
+     "null_match_rate": 0.1282,
+     "excess_over_null": 0.0307,
+     "fn_match_rate_among_warned": 0.2847,
+     "fn_match_rate_all": 0.1193,
+     "B_unmatch_rate": 0.8209
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.1022,
+      0.2246
+     ],
+     "null_match_rate": [
+      0.0931,
+      0.167
+     ],
+     "excess_over_null": [
+      -0.0081,
+      0.0726
+     ],
+     "fn_match_rate_among_warned": [
+      0.2083,
+      0.3788
+     ],
+     "fn_match_rate_all": [
+      0.0743,
+      0.1919
+     ],
+     "B_unmatch_rate": [
+      0.7395,
+      0.8921
+     ]
+    }
+   }
+  },
+  "cppcheck": {
+   "all": {
+    "pairs": 1031,
+    "cves": 302,
+    "V_findings": 34,
+    "V_matched": 13,
+    "V_functions_without_findings": 1014,
+    "V_functions_with_findings": 17,
+    "V_functions_with_matched_finding": 10,
+    "pure_insertion_pairs": 1,
+    "B_findings": 19,
+    "B_unmatched": 17,
+    "point": {
+     "warning_match_rate": 0.3824,
+     "null_match_rate": 0.1133,
+     "excess_over_null": 0.269,
+     "fn_match_rate_among_warned": 0.5882,
+     "fn_match_rate_all": 0.0097,
+     "B_unmatch_rate": 0.8947
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0588,
+      0.6667
+     ],
+     "null_match_rate": [
+      0.03,
+      0.1898
+     ],
+     "excess_over_null": [
+      0.0239,
+      0.4896
+     ],
+     "fn_match_rate_among_warned": [
+      0.1429,
+      0.8333
+     ],
+     "fn_match_rate_all": [
+      0.0011,
+      0.0272
+     ],
+     "B_unmatch_rate": [
+      0.5714,
+      1.0
+     ]
+    }
+   }
+  },
+  "flawfinder": {
+   "all": {
+    "pairs": 1031,
+    "cves": 302,
+    "V_findings": 384,
+    "V_matched": 39,
+    "V_functions_without_findings": 886,
+    "V_functions_with_findings": 145,
+    "V_functions_with_matched_finding": 32,
+    "pure_insertion_pairs": 1,
+    "B_findings": 378,
+    "B_unmatched": 333,
+    "point": {
+     "warning_match_rate": 0.1016,
+     "null_match_rate": 0.1095,
+     "excess_over_null": -0.0079,
+     "fn_match_rate_among_warned": 0.2207,
+     "fn_match_rate_all": 0.031,
+     "B_unmatch_rate": 0.881
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0576,
+      0.1584
+     ],
+     "null_match_rate": [
+      0.0712,
+      0.163
+     ],
+     "excess_over_null": [
+      -0.0532,
+      0.0356
+     ],
+     "fn_match_rate_among_warned": [
+      0.1351,
+      0.3151
+     ],
+     "fn_match_rate_all": [
+      0.0152,
+      0.0591
+     ],
+     "B_unmatch_rate": [
+      0.8159,
+      0.9329
+     ]
+    }
+   }
+  },
+  "semgrep": {
+   "all": {
+    "pairs": 1031,
+    "cves": 302,
+    "V_findings": 544,
+    "V_matched": 102,
+    "V_functions_without_findings": 866,
+    "V_functions_with_findings": 165,
+    "V_functions_with_matched_finding": 38,
+    "pure_insertion_pairs": 1,
+    "B_findings": 537,
+    "B_unmatched": 437,
+    "point": {
+     "warning_match_rate": 0.1875,
+     "null_match_rate": 0.1307,
+     "excess_over_null": 0.0568,
+     "fn_match_rate_among_warned": 0.2303,
+     "fn_match_rate_all": 0.0369,
+     "B_unmatch_rate": 0.8138
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0613,
+      0.297
+     ],
+     "null_match_rate": [
+      0.0513,
+      0.2024
+     ],
+     "excess_over_null": [
+      -0.0027,
+      0.1059
+     ],
+     "fn_match_rate_among_warned": [
+      0.1357,
+      0.3114
+     ],
+     "fn_match_rate_all": [
+      0.0163,
+      0.0658
+     ],
+     "B_unmatch_rate": [
+      0.6981,
+      0.9394
+     ]
+    }
+   }
+  }
+ },
+ "test_T": {
+  "mvam_v1164": {
+   "all": {
+    "pairs": 1159,
+    "cves": 548,
+    "V_findings": 1771,
+    "V_matched": 200,
+    "V_functions_without_findings": 679,
+    "V_functions_with_findings": 480,
+    "V_functions_with_matched_finding": 118,
+    "pure_insertion_pairs": 0,
+    "B_findings": 1705,
+    "B_unmatched": 1544,
+    "point": {
+     "warning_match_rate": 0.1129,
+     "null_match_rate": 0.0762,
+     "excess_over_null": 0.0367,
+     "fn_match_rate_among_warned": 0.2458,
+     "fn_match_rate_all": 0.1018,
+     "B_unmatch_rate": 0.9056
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0814,
+      0.151
+     ],
+     "null_match_rate": [
+      0.0619,
+      0.0922
+     ],
+     "excess_over_null": [
+      0.0092,
+      0.0679
+     ],
+     "fn_match_rate_among_warned": [
+      0.2014,
+      0.2925
+     ],
+     "fn_match_rate_all": [
+      0.0769,
+      0.129
+     ],
+     "B_unmatch_rate": [
+      0.8845,
+      0.9276
+     ]
+    }
+   },
+   "test_TP_subset": {
+    "pairs": 271,
+    "cves": 136,
+    "V_findings": 603,
+    "V_matched": 84,
+    "V_functions_without_findings": 154,
+    "V_functions_with_findings": 117,
+    "V_functions_with_matched_finding": 38,
+    "pure_insertion_pairs": 0,
+    "B_findings": 556,
+    "B_unmatched": 498,
+    "point": {
+     "warning_match_rate": 0.1393,
+     "null_match_rate": 0.0868,
+     "excess_over_null": 0.0525,
+     "fn_match_rate_among_warned": 0.3248,
+     "fn_match_rate_all": 0.1402,
+     "B_unmatch_rate": 0.8957
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0697,
+      0.2326
+     ],
+     "null_match_rate": [
+      0.0579,
+      0.1192
+     ],
+     "excess_over_null": [
+      -0.0047,
+      0.1334
+     ],
+     "fn_match_rate_among_warned": [
+      0.234,
+      0.4135
+     ],
+     "fn_match_rate_all": [
+      0.0924,
+      0.1905
+     ],
+     "B_unmatch_rate": [
+      0.8538,
+      0.9366
+     ]
+    }
+   }
+  },
+  "cppcheck": {
+   "all": {
+    "pairs": 1159,
+    "cves": 548,
+    "V_findings": 43,
+    "V_matched": 36,
+    "V_functions_without_findings": 1147,
+    "V_functions_with_findings": 12,
+    "V_functions_with_matched_finding": 7,
+    "pure_insertion_pairs": 0,
+    "B_findings": 18,
+    "B_unmatched": 9,
+    "point": {
+     "warning_match_rate": 0.8372,
+     "null_match_rate": 0.1729,
+     "excess_over_null": 0.6643,
+     "fn_match_rate_among_warned": 0.5833,
+     "fn_match_rate_all": 0.006,
+     "B_unmatch_rate": 0.5
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.2222,
+      0.9846
+     ],
+     "null_match_rate": [
+      0.0391,
+      0.2105
+     ],
+     "excess_over_null": [
+      0.1627,
+      0.7906
+     ],
+     "fn_match_rate_among_warned": [
+      0.2,
+      0.9091
+     ],
+     "fn_match_rate_all": [
+      0.0011,
+      0.013
+     ],
+     "B_unmatch_rate": [
+      0.25,
+      1.0
+     ]
+    }
+   },
+   "test_TP_subset": {
+    "pairs": 271,
+    "cves": 136,
+    "V_findings": 32,
+    "V_matched": 31,
+    "V_functions_without_findings": 266,
+    "V_functions_with_findings": 5,
+    "V_functions_with_matched_finding": 4,
+    "pure_insertion_pairs": 0,
+    "B_findings": 0,
+    "B_unmatched": 0,
+    "point": {
+     "warning_match_rate": 0.9688,
+     "null_match_rate": 0.197,
+     "excess_over_null": 0.7717,
+     "fn_match_rate_among_warned": 0.8,
+     "fn_match_rate_all": 0.0148,
+     "B_unmatch_rate": null
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0,
+      1.0
+     ],
+     "null_match_rate": [
+      0.0319,
+      0.2186
+     ],
+     "excess_over_null": [
+      -0.0882,
+      0.9681
+     ],
+     "fn_match_rate_among_warned": [
+      0.0,
+      1.0
+     ],
+     "fn_match_rate_all": [
+      0.0,
+      0.0395
+     ]
+    }
+   }
+  },
+  "flawfinder": {
+   "all": {
+    "pairs": 1159,
+    "cves": 548,
+    "V_findings": 500,
+    "V_matched": 74,
+    "V_functions_without_findings": 989,
+    "V_functions_with_findings": 170,
+    "V_functions_with_matched_finding": 39,
+    "pure_insertion_pairs": 0,
+    "B_findings": 497,
+    "B_unmatched": 419,
+    "point": {
+     "warning_match_rate": 0.148,
+     "null_match_rate": 0.0665,
+     "excess_over_null": 0.0815,
+     "fn_match_rate_among_warned": 0.2294,
+     "fn_match_rate_all": 0.0336,
+     "B_unmatch_rate": 0.8431
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0482,
+      0.2609
+     ],
+     "null_match_rate": [
+      0.0476,
+      0.0891
+     ],
+     "excess_over_null": [
+      -0.0034,
+      0.1757
+     ],
+     "fn_match_rate_among_warned": [
+      0.1095,
+      0.36
+     ],
+     "fn_match_rate_all": [
+      0.0147,
+      0.0556
+     ],
+     "B_unmatch_rate": [
+      0.7285,
+      0.94
+     ]
+    }
+   },
+   "test_TP_subset": {
+    "pairs": 271,
+    "cves": 136,
+    "V_findings": 235,
+    "V_matched": 45,
+    "V_functions_without_findings": 218,
+    "V_functions_with_findings": 53,
+    "V_functions_with_matched_finding": 12,
+    "pure_insertion_pairs": 0,
+    "B_findings": 235,
+    "B_unmatched": 190,
+    "point": {
+     "warning_match_rate": 0.1915,
+     "null_match_rate": 0.075,
+     "excess_over_null": 0.1165,
+     "fn_match_rate_among_warned": 0.2264,
+     "fn_match_rate_all": 0.0443,
+     "B_unmatch_rate": 0.8085
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0407,
+      0.3952
+     ],
+     "null_match_rate": [
+      0.0399,
+      0.1184
+     ],
+     "excess_over_null": [
+      -0.01,
+      0.2792
+     ],
+     "fn_match_rate_among_warned": [
+      0.1132,
+      0.3556
+     ],
+     "fn_match_rate_all": [
+      0.0196,
+      0.0772
+     ],
+     "B_unmatch_rate": [
+      0.6141,
+      0.9589
+     ]
+    }
+   }
+  },
+  "semgrep": {
+   "all": {
+    "pairs": 1159,
+    "cves": 548,
+    "V_findings": 826,
+    "V_matched": 104,
+    "V_functions_without_findings": 942,
+    "V_functions_with_findings": 217,
+    "V_functions_with_matched_finding": 45,
+    "pure_insertion_pairs": 0,
+    "B_findings": 774,
+    "B_unmatched": 712,
+    "point": {
+     "warning_match_rate": 0.1259,
+     "null_match_rate": 0.0598,
+     "excess_over_null": 0.0661,
+     "fn_match_rate_among_warned": 0.2074,
+     "fn_match_rate_all": 0.0388,
+     "B_unmatch_rate": 0.9199
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0412,
+      0.1997
+     ],
+     "null_match_rate": [
+      0.0374,
+      0.078
+     ],
+     "excess_over_null": [
+      -0.0011,
+      0.1233
+     ],
+     "fn_match_rate_among_warned": [
+      0.1111,
+      0.2821
+     ],
+     "fn_match_rate_all": [
+      0.0178,
+      0.0636
+     ],
+     "B_unmatch_rate": [
+      0.8549,
+      0.9642
+     ]
+    }
+   },
+   "test_TP_subset": {
+    "pairs": 271,
+    "cves": 136,
+    "V_findings": 139,
+    "V_matched": 22,
+    "V_functions_without_findings": 231,
+    "V_functions_with_findings": 40,
+    "V_functions_with_matched_finding": 5,
+    "pure_insertion_pairs": 0,
+    "B_findings": 139,
+    "B_unmatched": 116,
+    "point": {
+     "warning_match_rate": 0.1583,
+     "null_match_rate": 0.0877,
+     "excess_over_null": 0.0706,
+     "fn_match_rate_among_warned": 0.125,
+     "fn_match_rate_all": 0.0185,
+     "B_unmatch_rate": 0.8345
+    },
+    "ci95_cve_cluster": {
+     "warning_match_rate": [
+      0.0104,
+      0.3448
+     ],
+     "null_match_rate": [
+      0.0403,
+      0.1389
+     ],
+     "excess_over_null": [
+      -0.0541,
+      0.2119
+     ],
+     "fn_match_rate_among_warned": [
+      0.027,
+      0.2353
+     ],
+     "fn_match_rate_all": [
+      0.0036,
+      0.0364
+     ],
+     "B_unmatch_rate": [
+      0.6468,
+      0.9817
+     ]
+    }
+   }
+  }
+ }
+}

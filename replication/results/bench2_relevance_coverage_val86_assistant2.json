@@ -1,0 +1,60 @@
+{
+ "mode": "human_first_round",
+ "target_population": "intermediate temporal cohort excluding the unsampled P_R strata: 1,001 of 1,031 pairs",
+ "unit_of_analysis": "vulnerable function (estimate); CVE cluster (uncertainty); warnings are not independent",
+ "functions": 86,
+ "warnings": 163,
+ "warning_level": {
+  "Relevant": 30,
+  "Unrelated": 126,
+  "Uncertain": 7
+ },
+ "function_level_unweighted": {
+  "Yes": 18,
+  "No": 64,
+  "Unresolved": 4
+ },
+ "weighted_presence_conservative": {
+  "rate": 0.1534,
+  "ci95": [
+   0.0621,
+   0.2509
+  ],
+  "population_covered": 1001
+ },
+ "weighted_presence_sensitivity": {
+  "rate": 0.191,
+  "ci95": [
+   0.1121,
+   0.2747
+  ],
+  "population_covered": 1001
+ },
+ "weighted_unresolved": {
+  "rate": 0.0376,
+  "ci95": [
+   0.0026,
+   0.0985
+  ],
+  "population_covered": 1001
+ },
+ "sensitivity_whole_cve_bootstrap_conservative": {
+  "rate": 0.1534,
+  "ci95": [
+   0.047,
+   0.302
+  ]
+ },
+ "sensitivity_whole_cve_bootstrap_sensitivity": {
+  "rate": 0.191,
+  "ci95": [
+   0.074,
+   0.3418
+  ]
+ },
+ "excluded_population_unsampled_strata": 30,
+ "function_label_mismatches": [],
+ "presence_decision": "strong evidence the presence condition is not met",
+ "presence_decision_whole_cve_sensitivity": "uncertain (estimate < threshold, CI overlaps): prioritisation paused for insufficient evidence, not rejected as infeasible",
+ "note": "0.30 is a research-management threshold, not a statistical criterion; the second Go condition (overall P@1 gain >= 0.10 on an independent sample) is evaluated separately"
+}

@@ -1,0 +1,383 @@
+{
+ "dev": {
+  "mvam_v1164": {
+   "all": {
+    "pairs": 1225,
+    "Acc.B": 0.6816,
+    "P_C": 835,
+    "P_V": 130,
+    "P_B": 245,
+    "P_R": 15,
+    "discordant": 850,
+    "discordant_P_C_share": 0.982,
+    "V_finding_spatial_match_rate": 0.263,
+    "B_finding_spatial_unmatch_rate": 0.865,
+    "findings_V": 2563,
+    "findings_B": 437,
+    "stages": {
+     "P_C:V_flag_unmatched": 357,
+     "P_C:V_flag_matched": 478,
+     "P_B:op_at_fix_not_flagged": 161,
+     "P_V:fix_site_still_flagged_in_B": 26,
+     "P_V:V_flags_spatially_unmatched": 104,
+     "P_B:no_classified_memory_op_at_fix": 84
+    }
+   }
+  },
+  "cppcheck": {
+   "all": {
+    "pairs": 1225,
+    "Acc.B": 0.0049,
+    "P_C": 6,
+    "P_V": 17,
+    "P_B": 1201,
+    "P_R": 1,
+    "discordant": 7,
+    "discordant_P_C_share": 0.857,
+    "V_finding_spatial_match_rate": 0.24,
+    "B_finding_spatial_unmatch_rate": 0.951,
+    "findings_V": 50,
+    "findings_B": 41,
+    "stages": {
+     "P_B:op_at_fix_not_flagged": 881,
+     "P_B:no_classified_memory_op_at_fix": 320,
+     "P_V:V_flags_spatially_unmatched": 15,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 1,
+     "P_C:V_flag_matched": 6,
+     "P_V:fix_site_still_flagged_in_B": 1
+    }
+   }
+  },
+  "flawfinder": {
+   "all": {
+    "pairs": 1225,
+    "Acc.B": 0.0114,
+    "P_C": 14,
+    "P_V": 217,
+    "P_B": 986,
+    "P_R": 8,
+    "discordant": 22,
+    "discordant_P_C_share": 0.636,
+    "V_finding_spatial_match_rate": 0.221,
+    "B_finding_spatial_unmatch_rate": 0.858,
+    "findings_V": 723,
+    "findings_B": 650,
+    "stages": {
+     "P_B:op_at_fix_not_flagged": 711,
+     "P_V:V_flags_spatially_unmatched": 159,
+     "P_B:no_classified_memory_op_at_fix": 275,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 8,
+     "P_V:fix_site_still_flagged_in_B": 50,
+     "P_C:V_flag_matched": 14
+    }
+   }
+  },
+  "semgrep": {
+   "all": {
+    "pairs": 1225,
+    "Acc.B": 0.0082,
+    "P_C": 10,
+    "P_V": 279,
+    "P_B": 932,
+    "P_R": 4,
+    "discordant": 14,
+    "discordant_P_C_share": 0.714,
+    "V_finding_spatial_match_rate": 0.143,
+    "B_finding_spatial_unmatch_rate": 0.888,
+    "findings_V": 861,
+    "findings_B": 827,
+    "stages": {
+     "P_B:op_at_fix_not_flagged": 676,
+     "P_V:V_flags_spatially_unmatched": 215,
+     "P_B:no_classified_memory_op_at_fix": 256,
+     "P_V:fix_site_still_flagged_in_B": 52,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 12,
+     "P_C:V_flag_matched": 10
+    }
+   }
+  }
+ },
+ "val": {
+  "mvam_v1164": {
+   "all": {
+    "pairs": 1031,
+    "Acc.B": 0.0252,
+    "P_C": 26,
+    "P_V": 403,
+    "P_B": 572,
+    "P_R": 30,
+    "discordant": 56,
+    "discordant_P_C_share": 0.464,
+    "V_finding_spatial_match_rate": 0.159,
+    "B_finding_spatial_unmatch_rate": 0.821,
+    "findings_V": 1605,
+    "findings_B": 1753,
+    "stages": {
+     "P_V:fix_site_still_flagged_in_B": 89,
+     "P_V:V_flags_spatially_unmatched": 301,
+     "P_B:op_at_fix_not_flagged": 227,
+     "P_B:no_classified_memory_op_at_fix": 345,
+     "P_C:V_flag_matched": 21,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 13,
+     "P_C:V_flag_unmatched": 5
+    }
+   }
+  },
+  "cppcheck": {
+   "all": {
+    "pairs": 1031,
+    "Acc.B": 0.0087,
+    "P_C": 9,
+    "P_V": 8,
+    "P_B": 1014,
+    "P_R": 0,
+    "discordant": 9,
+    "discordant_P_C_share": 1.0,
+    "V_finding_spatial_match_rate": 0.382,
+    "B_finding_spatial_unmatch_rate": 0.895,
+    "findings_V": 34,
+    "findings_B": 19,
+    "stages": {
+     "P_B:op_at_fix_not_flagged": 505,
+     "P_B:no_classified_memory_op_at_fix": 509,
+     "P_V:V_flags_spatially_unmatched": 5,
+     "P_C:V_flag_matched": 7,
+     "P_C:V_flag_unmatched": 2,
+     "P_V:fix_site_still_flagged_in_B": 2,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 1
+    }
+   }
+  },
+  "flawfinder": {
+   "all": {
+    "pairs": 1031,
+    "Acc.B": 0.0058,
+    "P_C": 6,
+    "P_V": 139,
+    "P_B": 884,
+    "P_R": 2,
+    "discordant": 8,
+    "discordant_P_C_share": 0.75,
+    "V_finding_spatial_match_rate": 0.102,
+    "B_finding_spatial_unmatch_rate": 0.881,
+    "findings_V": 384,
+    "findings_B": 378,
+    "stages": {
+     "P_V:fix_site_still_flagged_in_B": 25,
+     "P_B:no_classified_memory_op_at_fix": 463,
+     "P_B:op_at_fix_not_flagged": 421,
+     "P_V:V_flags_spatially_unmatched": 113,
+     "P_C:V_flag_matched": 6,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 1
+    }
+   }
+  },
+  "semgrep": {
+   "all": {
+    "pairs": 1031,
+    "Acc.B": 0.0068,
+    "P_C": 7,
+    "P_V": 158,
+    "P_B": 864,
+    "P_R": 2,
+    "discordant": 9,
+    "discordant_P_C_share": 0.778,
+    "V_finding_spatial_match_rate": 0.188,
+    "B_finding_spatial_unmatch_rate": 0.814,
+    "findings_V": 544,
+    "findings_B": 537,
+    "stages": {
+     "P_B:op_at_fix_not_flagged": 413,
+     "P_B:no_classified_memory_op_at_fix": 451,
+     "P_V:V_flags_spatially_unmatched": 127,
+     "P_V:fix_site_still_flagged_in_B": 31,
+     "P_C:V_flag_matched": 7
+    }
+   }
+  }
+ },
+ "test_T": {
+  "mvam_v1164": {
+   "all": {
+    "pairs": 1159,
+    "Acc.B": 0.0121,
+    "P_C": 14,
+    "P_V": 464,
+    "P_B": 672,
+    "P_R": 9,
+    "discordant": 23,
+    "discordant_P_C_share": 0.609,
+    "V_finding_spatial_match_rate": 0.113,
+    "B_finding_spatial_unmatch_rate": 0.906,
+    "findings_V": 1771,
+    "findings_B": 1705,
+    "stages": {
+     "P_V:V_flags_spatially_unmatched": 359,
+     "P_B:op_at_fix_not_flagged": 389,
+     "P_B:no_classified_memory_op_at_fix": 283,
+     "P_C:V_flag_matched": 12,
+     "P_V:fix_site_still_flagged_in_B": 89,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 16,
+     "P_C:V_flag_unmatched": 2
+    }
+   },
+   "test_TP": {
+    "pairs": 271,
+    "Acc.B": 0.0148,
+    "P_C": 4,
+    "P_V": 112,
+    "P_B": 151,
+    "P_R": 4,
+    "discordant": 8,
+    "discordant_P_C_share": 0.5,
+    "V_finding_spatial_match_rate": 0.139,
+    "B_finding_spatial_unmatch_rate": 0.896,
+    "findings_V": 603,
+    "findings_B": 556,
+    "stages": {
+     "P_B:no_classified_memory_op_at_fix": 43,
+     "P_V:V_flags_spatially_unmatched": 79,
+     "P_C:V_flag_matched": 4,
+     "P_V:fix_site_still_flagged_in_B": 26,
+     "P_B:op_at_fix_not_flagged": 108,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 7
+    }
+   }
+  },
+  "cppcheck": {
+   "all": {
+    "pairs": 1159,
+    "Acc.B": 0.006,
+    "P_C": 7,
+    "P_V": 5,
+    "P_B": 1146,
+    "P_R": 1,
+    "discordant": 8,
+    "discordant_P_C_share": 0.875,
+    "V_finding_spatial_match_rate": 0.837,
+    "B_finding_spatial_unmatch_rate": 0.5,
+    "findings_V": 43,
+    "findings_B": 18,
+    "stages": {
+     "P_B:op_at_fix_not_flagged": 709,
+     "P_B:no_classified_memory_op_at_fix": 437,
+     "P_C:V_flag_matched": 6,
+     "P_C:V_flag_unmatched": 1,
+     "P_V:V_flags_spatially_unmatched": 4,
+     "P_V:fix_site_still_flagged_in_B": 1
+    }
+   },
+   "test_TP": {
+    "pairs": 271,
+    "Acc.B": 0.0185,
+    "P_C": 5,
+    "P_V": 0,
+    "P_B": 266,
+    "P_R": 0,
+    "discordant": 5,
+    "discordant_P_C_share": 1.0,
+    "V_finding_spatial_match_rate": 0.969,
+    "B_finding_spatial_unmatch_rate": null,
+    "findings_V": 32,
+    "findings_B": 0,
+    "stages": {
+     "P_B:no_classified_memory_op_at_fix": 68,
+     "P_B:op_at_fix_not_flagged": 198,
+     "P_C:V_flag_matched": 4,
+     "P_C:V_flag_unmatched": 1
+    }
+   }
+  },
+  "flawfinder": {
+   "all": {
+    "pairs": 1159,
+    "Acc.B": 0.0017,
+    "P_C": 2,
+    "P_V": 168,
+    "P_B": 988,
+    "P_R": 1,
+    "discordant": 3,
+    "discordant_P_C_share": 0.667,
+    "V_finding_spatial_match_rate": 0.148,
+    "B_finding_spatial_unmatch_rate": 0.843,
+    "findings_V": 500,
+    "findings_B": 497,
+    "stages": {
+     "P_B:op_at_fix_not_flagged": 600,
+     "P_V:V_flags_spatially_unmatched": 131,
+     "P_B:no_classified_memory_op_at_fix": 388,
+     "P_V:fix_site_still_flagged_in_B": 34,
+     "P_C:V_flag_matched": 2,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 3
+    }
+   },
+   "test_TP": {
+    "pairs": 271,
+    "Acc.B": 0.0037,
+    "P_C": 1,
+    "P_V": 52,
+    "P_B": 217,
+    "P_R": 1,
+    "discordant": 2,
+    "discordant_P_C_share": 0.5,
+    "V_finding_spatial_match_rate": 0.191,
+    "B_finding_spatial_unmatch_rate": 0.809,
+    "findings_V": 235,
+    "findings_B": 235,
+    "stages": {
+     "P_B:no_classified_memory_op_at_fix": 58,
+     "P_B:op_at_fix_not_flagged": 159,
+     "P_V:V_flags_spatially_unmatched": 41,
+     "P_V:fix_site_still_flagged_in_B": 10,
+     "P_C:V_flag_matched": 1,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 1
+    }
+   }
+  },
+  "semgrep": {
+   "all": {
+    "pairs": 1159,
+    "Acc.B": 0.0173,
+    "P_C": 20,
+    "P_V": 197,
+    "P_B": 941,
+    "P_R": 1,
+    "discordant": 21,
+    "discordant_P_C_share": 0.952,
+    "V_finding_spatial_match_rate": 0.126,
+    "B_finding_spatial_unmatch_rate": 0.92,
+    "findings_V": 826,
+    "findings_B": 774,
+    "stages": {
+     "P_V:V_flags_spatially_unmatched": 172,
+     "P_B:op_at_fix_not_flagged": 568,
+     "P_B:no_classified_memory_op_at_fix": 373,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 3,
+     "P_V:fix_site_still_flagged_in_B": 22,
+     "P_C:V_flag_matched": 20
+    }
+   },
+   "test_TP": {
+    "pairs": 271,
+    "Acc.B": 0.0,
+    "P_C": 0,
+    "P_V": 40,
+    "P_B": 231,
+    "P_R": 0,
+    "discordant": 0,
+    "discordant_P_C_share": null,
+    "V_finding_spatial_match_rate": 0.158,
+    "B_finding_spatial_unmatch_rate": 0.835,
+    "findings_V": 139,
+    "findings_B": 139,
+    "stages": {
+     "P_B:no_classified_memory_op_at_fix": 59,
+     "P_B:op_at_fix_not_flagged": 172,
+     "P_V:V_flags_spatially_unmatched": 35,
+     "P_V:fix_site_cleared_unmatched_B_flags_remain": 2,
+     "P_V:fix_site_still_flagged_in_B": 3
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "labels": "_assistant2",
+ "warnings_joined": 163,
+ "warnings_unmatched": 0,
+ "relation_x_label": {
+  "direct": {
+   "Relevant": 18,
+   "Uncertain": 2,
+   "Unrelated": 40
+  },
+  "control_flow": {
+   "Relevant": 3,
+   "Uncertain": 0,
+   "Unrelated": 13
+  },
+  "data_flow": {
+   "Relevant": 3,
+   "Uncertain": 1,
+   "Unrelated": 31
+  },
+  "context_dependent": {
+   "Relevant": 6,
+   "Uncertain": 3,
+   "Unrelated": 33
+  },
+  "unresolved": {
+   "Relevant": 0,
+   "Uncertain": 1,
+   "Unrelated": 9
+  }
+ },
+ "aligned_x_label": {
+  "aligned": {
+   "Relevant": 18,
+   "Uncertain": 2,
+   "Unrelated": 40
+  },
+  "not_aligned": {
+   "Relevant": 12,
+   "Uncertain": 5,
+   "Unrelated": 86
+  }
+ },
+ "relevant_outside_pm1": 12,
+ "relevant_total": 30,
+ "aligned_but_unrelated": 40,
+ "aligned_total": 60,
+ "function_aligned_x_presence": {
+  "aligned": {
+   "Yes": 15,
+   "Unresolved": 2,
+   "No": 6
+  },
+  "not_aligned": {
+   "Yes": 3,
+   "Unresolved": 2,
+   "No": 58
+  }
+ }
+}

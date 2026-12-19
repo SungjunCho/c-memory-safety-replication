@@ -1,0 +1,1302 @@
+{
+ "meta": {
+  "bootstrap": "CVE-cluster within cohort, B=2000, seed=42, percentile",
+  "status": "exploratory / post hoc (BENCH2_PROTOCOL_v0.4)",
+  "note": "test_TP_subset is nested in test_T; do not pool. RQ2 CIs are paired across configs."
+ },
+ "RQ1": {
+  "dev": {
+   "mvam_v1164": {
+    "all": {
+     "pairs": 1225,
+     "cves": 654,
+     "P_C": 835,
+     "P_V": 130,
+     "P_B": 245,
+     "P_R": 15,
+     "point": {
+      "Acc.B": 0.6816,
+      "rate_P_C": 0.6816,
+      "rate_P_V": 0.1061,
+      "rate_P_B": 0.2,
+      "rate_P_R": 0.0122,
+      "vuln_flag_rate": 0.7878,
+      "patched_flag_rate": 0.1184
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.6454,
+       0.7189
+      ],
+      "rate_P_C": [
+       0.6454,
+       0.7189
+      ],
+      "rate_P_V": [
+       0.0872,
+       0.1264
+      ],
+      "rate_P_B": [
+       0.1694,
+       0.2292
+      ],
+      "rate_P_R": [
+       0.0068,
+       0.0187
+      ],
+      "vuln_flag_rate": [
+       0.7585,
+       0.8193
+      ],
+      "patched_flag_rate": [
+       0.0989,
+       0.1402
+      ]
+     }
+    }
+   },
+   "cppcheck": {
+    "all": {
+     "pairs": 1225,
+     "cves": 654,
+     "P_C": 6,
+     "P_V": 17,
+     "P_B": 1201,
+     "P_R": 1,
+     "point": {
+      "Acc.B": 0.0049,
+      "rate_P_C": 0.0049,
+      "rate_P_V": 0.0139,
+      "rate_P_B": 0.9804,
+      "rate_P_R": 0.0008,
+      "vuln_flag_rate": 0.0188,
+      "patched_flag_rate": 0.0147
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0,
+       0.0127
+      ],
+      "rate_P_C": [
+       0.0,
+       0.0127
+      ],
+      "rate_P_V": [
+       0.0059,
+       0.0238
+      ],
+      "rate_P_B": [
+       0.9673,
+       0.9903
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0026
+      ],
+      "vuln_flag_rate": [
+       0.0089,
+       0.0319
+      ],
+      "patched_flag_rate": [
+       0.0065,
+       0.0249
+      ]
+     }
+    }
+   },
+   "flawfinder": {
+    "all": {
+     "pairs": 1225,
+     "cves": 654,
+     "P_C": 14,
+     "P_V": 217,
+     "P_B": 986,
+     "P_R": 8,
+     "point": {
+      "Acc.B": 0.0114,
+      "rate_P_C": 0.0114,
+      "rate_P_V": 0.1771,
+      "rate_P_B": 0.8049,
+      "rate_P_R": 0.0065,
+      "vuln_flag_rate": 0.1886,
+      "patched_flag_rate": 0.1837
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0054,
+       0.0183
+      ],
+      "rate_P_C": [
+       0.0054,
+       0.0183
+      ],
+      "rate_P_V": [
+       0.1527,
+       0.2046
+      ],
+      "rate_P_B": [
+       0.7754,
+       0.8316
+      ],
+      "rate_P_R": [
+       0.0024,
+       0.0114
+      ],
+      "vuln_flag_rate": [
+       0.1629,
+       0.2176
+      ],
+      "patched_flag_rate": [
+       0.1593,
+       0.2109
+      ]
+     }
+    }
+   },
+   "semgrep": {
+    "all": {
+     "pairs": 1225,
+     "cves": 654,
+     "P_C": 10,
+     "P_V": 279,
+     "P_B": 932,
+     "P_R": 4,
+     "point": {
+      "Acc.B": 0.0082,
+      "rate_P_C": 0.0082,
+      "rate_P_V": 0.2278,
+      "rate_P_B": 0.7608,
+      "rate_P_R": 0.0033,
+      "vuln_flag_rate": 0.2359,
+      "patched_flag_rate": 0.231
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0024,
+       0.0158
+      ],
+      "rate_P_C": [
+       0.0024,
+       0.0158
+      ],
+      "rate_P_V": [
+       0.1935,
+       0.2659
+      ],
+      "rate_P_B": [
+       0.723,
+       0.7947
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0079
+      ],
+      "vuln_flag_rate": [
+       0.2021,
+       0.2736
+      ],
+      "patched_flag_rate": [
+       0.1968,
+       0.2692
+      ]
+     }
+    }
+   }
+  },
+  "val": {
+   "mvam_v1164": {
+    "all": {
+     "pairs": 1031,
+     "cves": 302,
+     "P_C": 26,
+     "P_V": 403,
+     "P_B": 572,
+     "P_R": 30,
+     "point": {
+      "Acc.B": 0.0252,
+      "rate_P_C": 0.0252,
+      "rate_P_V": 0.3909,
+      "rate_P_B": 0.5548,
+      "rate_P_R": 0.0291,
+      "vuln_flag_rate": 0.4161,
+      "patched_flag_rate": 0.42
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0137,
+       0.0403
+      ],
+      "rate_P_C": [
+       0.0137,
+       0.0403
+      ],
+      "rate_P_V": [
+       0.3123,
+       0.4976
+      ],
+      "rate_P_B": [
+       0.4337,
+       0.6452
+      ],
+      "rate_P_R": [
+       0.0079,
+       0.0583
+      ],
+      "vuln_flag_rate": [
+       0.3393,
+       0.5245
+      ],
+      "patched_flag_rate": [
+       0.3296,
+       0.5387
+      ]
+     }
+    }
+   },
+   "cppcheck": {
+    "all": {
+     "pairs": 1031,
+     "cves": 302,
+     "P_C": 9,
+     "P_V": 8,
+     "P_B": 1014,
+     "P_R": 0,
+     "point": {
+      "Acc.B": 0.0087,
+      "rate_P_C": 0.0087,
+      "rate_P_V": 0.0078,
+      "rate_P_B": 0.9835,
+      "rate_P_R": 0.0,
+      "vuln_flag_rate": 0.0165,
+      "patched_flag_rate": 0.0078
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0,
+       0.0286
+      ],
+      "rate_P_C": [
+       0.0,
+       0.0286
+      ],
+      "rate_P_V": [
+       0.0024,
+       0.016
+      ],
+      "rate_P_B": [
+       0.9621,
+       0.9952
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0
+      ],
+      "vuln_flag_rate": [
+       0.0048,
+       0.0382
+      ],
+      "patched_flag_rate": [
+       0.0024,
+       0.016
+      ]
+     }
+    }
+   },
+   "flawfinder": {
+    "all": {
+     "pairs": 1031,
+     "cves": 302,
+     "P_C": 6,
+     "P_V": 139,
+     "P_B": 884,
+     "P_R": 2,
+     "point": {
+      "Acc.B": 0.0058,
+      "rate_P_C": 0.0058,
+      "rate_P_V": 0.1348,
+      "rate_P_B": 0.8574,
+      "rate_P_R": 0.0019,
+      "vuln_flag_rate": 0.1406,
+      "patched_flag_rate": 0.1368
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0016,
+       0.013
+      ],
+      "rate_P_C": [
+       0.0016,
+       0.013
+      ],
+      "rate_P_V": [
+       0.0905,
+       0.1993
+      ],
+      "rate_P_B": [
+       0.7887,
+       0.905
+      ],
+      "rate_P_R": [
+       0.0,
+       0.006
+      ],
+      "vuln_flag_rate": [
+       0.0944,
+       0.2088
+      ],
+      "patched_flag_rate": [
+       0.0919,
+       0.2027
+      ]
+     }
+    }
+   },
+   "semgrep": {
+    "all": {
+     "pairs": 1031,
+     "cves": 302,
+     "P_C": 7,
+     "P_V": 158,
+     "P_B": 864,
+     "P_R": 2,
+     "point": {
+      "Acc.B": 0.0068,
+      "rate_P_C": 0.0068,
+      "rate_P_V": 0.1532,
+      "rate_P_B": 0.838,
+      "rate_P_R": 0.0019,
+      "vuln_flag_rate": 0.16,
+      "patched_flag_rate": 0.1552
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0008,
+       0.0185
+      ],
+      "rate_P_C": [
+       0.0008,
+       0.0185
+      ],
+      "rate_P_V": [
+       0.0907,
+       0.2301
+      ],
+      "rate_P_B": [
+       0.7583,
+       0.9042
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0075
+      ],
+      "vuln_flag_rate": [
+       0.0951,
+       0.2397
+      ],
+      "patched_flag_rate": [
+       0.0918,
+       0.2326
+      ]
+     }
+    }
+   }
+  },
+  "test_T": {
+   "mvam_v1164": {
+    "all": {
+     "pairs": 1159,
+     "cves": 548,
+     "P_C": 14,
+     "P_V": 464,
+     "P_B": 672,
+     "P_R": 9,
+     "point": {
+      "Acc.B": 0.0121,
+      "rate_P_C": 0.0121,
+      "rate_P_V": 0.4003,
+      "rate_P_B": 0.5798,
+      "rate_P_R": 0.0078,
+      "vuln_flag_rate": 0.4124,
+      "patched_flag_rate": 0.4081
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0059,
+       0.0201
+      ],
+      "rate_P_C": [
+       0.0059,
+       0.0201
+      ],
+      "rate_P_V": [
+       0.3389,
+       0.4569
+      ],
+      "rate_P_B": [
+       0.5229,
+       0.6442
+      ],
+      "rate_P_R": [
+       0.0028,
+       0.0142
+      ],
+      "vuln_flag_rate": [
+       0.3484,
+       0.4704
+      ],
+      "patched_flag_rate": [
+       0.3457,
+       0.4642
+      ]
+     }
+    },
+    "test_TP_subset": {
+     "pairs": 271,
+     "cves": 136,
+     "P_C": 4,
+     "P_V": 112,
+     "P_B": 151,
+     "P_R": 4,
+     "point": {
+      "Acc.B": 0.0148,
+      "rate_P_C": 0.0148,
+      "rate_P_V": 0.4133,
+      "rate_P_B": 0.5572,
+      "rate_P_R": 0.0148,
+      "vuln_flag_rate": 0.428,
+      "patched_flag_rate": 0.428
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0032,
+       0.0325
+      ],
+      "rate_P_C": [
+       0.0032,
+       0.0325
+      ],
+      "rate_P_V": [
+       0.3345,
+       0.4945
+      ],
+      "rate_P_B": [
+       0.472,
+       0.6402
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0341
+      ],
+      "vuln_flag_rate": [
+       0.3493,
+       0.5126
+      ],
+      "patched_flag_rate": [
+       0.3477,
+       0.5097
+      ]
+     }
+    }
+   },
+   "cppcheck": {
+    "all": {
+     "pairs": 1159,
+     "cves": 548,
+     "P_C": 7,
+     "P_V": 5,
+     "P_B": 1146,
+     "P_R": 1,
+     "point": {
+      "Acc.B": 0.006,
+      "rate_P_C": 0.006,
+      "rate_P_V": 0.0043,
+      "rate_P_B": 0.9888,
+      "rate_P_R": 0.0009,
+      "vuln_flag_rate": 0.0104,
+      "patched_flag_rate": 0.0052
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0015,
+       0.0131
+      ],
+      "rate_P_C": [
+       0.0015,
+       0.0131
+      ],
+      "rate_P_V": [
+       0.0008,
+       0.0085
+      ],
+      "rate_P_B": [
+       0.9812,
+       0.9949
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0031
+      ],
+      "vuln_flag_rate": [
+       0.0045,
+       0.0177
+      ],
+      "patched_flag_rate": [
+       0.001,
+       0.0098
+      ]
+     }
+    },
+    "test_TP_subset": {
+     "pairs": 271,
+     "cves": 136,
+     "P_C": 5,
+     "P_V": 0,
+     "P_B": 266,
+     "P_R": 0,
+     "point": {
+      "Acc.B": 0.0185,
+      "rate_P_C": 0.0185,
+      "rate_P_V": 0.0,
+      "rate_P_B": 0.9815,
+      "rate_P_R": 0.0,
+      "vuln_flag_rate": 0.0185,
+      "patched_flag_rate": 0.0
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0,
+       0.0426
+      ],
+      "rate_P_C": [
+       0.0,
+       0.0426
+      ],
+      "rate_P_V": [
+       0.0,
+       0.0
+      ],
+      "rate_P_B": [
+       0.9574,
+       1.0
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0
+      ],
+      "vuln_flag_rate": [
+       0.0,
+       0.0426
+      ],
+      "patched_flag_rate": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "flawfinder": {
+    "all": {
+     "pairs": 1159,
+     "cves": 548,
+     "P_C": 2,
+     "P_V": 168,
+     "P_B": 988,
+     "P_R": 1,
+     "point": {
+      "Acc.B": 0.0017,
+      "rate_P_C": 0.0017,
+      "rate_P_V": 0.145,
+      "rate_P_B": 0.8525,
+      "rate_P_R": 0.0009,
+      "vuln_flag_rate": 0.1467,
+      "patched_flag_rate": 0.1458
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0,
+       0.0047
+      ],
+      "rate_P_C": [
+       0.0,
+       0.0047
+      ],
+      "rate_P_V": [
+       0.1174,
+       0.175
+      ],
+      "rate_P_B": [
+       0.8224,
+       0.8811
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0029
+      ],
+      "vuln_flag_rate": [
+       0.1186,
+       0.1771
+      ],
+      "patched_flag_rate": [
+       0.1178,
+       0.1757
+      ]
+     }
+    },
+    "test_TP_subset": {
+     "pairs": 271,
+     "cves": 136,
+     "P_C": 1,
+     "P_V": 52,
+     "P_B": 217,
+     "P_R": 1,
+     "point": {
+      "Acc.B": 0.0037,
+      "rate_P_C": 0.0037,
+      "rate_P_V": 0.1919,
+      "rate_P_B": 0.8007,
+      "rate_P_R": 0.0037,
+      "vuln_flag_rate": 0.1956,
+      "patched_flag_rate": 0.1956
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0,
+       0.0128
+      ],
+      "rate_P_C": [
+       0.0,
+       0.0128
+      ],
+      "rate_P_V": [
+       0.1385,
+       0.2591
+      ],
+      "rate_P_B": [
+       0.7327,
+       0.8558
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0126
+      ],
+      "vuln_flag_rate": [
+       0.1423,
+       0.2628
+      ],
+      "patched_flag_rate": [
+       0.1409,
+       0.2629
+      ]
+     }
+    }
+   },
+   "semgrep": {
+    "all": {
+     "pairs": 1159,
+     "cves": 548,
+     "P_C": 20,
+     "P_V": 197,
+     "P_B": 941,
+     "P_R": 1,
+     "point": {
+      "Acc.B": 0.0173,
+      "rate_P_C": 0.0173,
+      "rate_P_V": 0.17,
+      "rate_P_B": 0.8119,
+      "rate_P_R": 0.0009,
+      "vuln_flag_rate": 0.1872,
+      "patched_flag_rate": 0.1708
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0,
+       0.041
+      ],
+      "rate_P_C": [
+       0.0,
+       0.041
+      ],
+      "rate_P_V": [
+       0.1307,
+       0.2118
+      ],
+      "rate_P_B": [
+       0.7564,
+       0.8622
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0031
+      ],
+      "vuln_flag_rate": [
+       0.1367,
+       0.243
+      ],
+      "patched_flag_rate": [
+       0.1313,
+       0.213
+      ]
+     }
+    },
+    "test_TP_subset": {
+     "pairs": 271,
+     "cves": 136,
+     "P_C": 0,
+     "P_V": 40,
+     "P_B": 231,
+     "P_R": 0,
+     "point": {
+      "Acc.B": 0.0,
+      "rate_P_C": 0.0,
+      "rate_P_V": 0.1476,
+      "rate_P_B": 0.8524,
+      "rate_P_R": 0.0,
+      "vuln_flag_rate": 0.1476,
+      "patched_flag_rate": 0.1476
+     },
+     "ci95_cve_cluster": {
+      "Acc.B": [
+       0.0,
+       0.0
+      ],
+      "rate_P_C": [
+       0.0,
+       0.0
+      ],
+      "rate_P_V": [
+       0.1047,
+       0.1984
+      ],
+      "rate_P_B": [
+       0.8017,
+       0.8953
+      ],
+      "rate_P_R": [
+       0.0,
+       0.0
+      ],
+      "vuln_flag_rate": [
+       0.1047,
+       0.1984
+      ],
+      "patched_flag_rate": [
+       0.1047,
+       0.1984
+      ]
+     }
+    }
+   }
+  },
+  "llm_qwen2.5-coder-7b_p2_t2": {
+   "val_sample200": {
+    "split": "val",
+    "subset": "val_sample200",
+    "pairs": 200,
+    "Acc.B": 0.05,
+    "P_C": 10,
+    "P_V": 132,
+    "P_B": 44,
+    "P_R": 14,
+    "patched_flag_rate": 0.73,
+    "cve_cluster_ci95": [
+     0.0131,
+     0.1507
+    ],
+    "unparseable": 0,
+    "truncated": 18,
+    "source": "bench2_llm_val_sample200_qwen2.5-coder_7b-instruct-q4_K_M_p2_t2.json"
+   },
+   "test_TP": {
+    "split": "test_T",
+    "subset": "test_TP",
+    "pairs": 271,
+    "Acc.B": 0.0295,
+    "P_C": 8,
+    "P_V": 222,
+    "P_B": 35,
+    "P_R": 6,
+    "patched_flag_rate": 0.8413,
+    "cve_cluster_ci95": [
+     0.0101,
+     0.0526
+    ],
+    "unparseable": 0,
+    "truncated": 15,
+    "source": "bench2_llm_test_TP_qwen2.5-coder_7b-instruct-q4_K_M_p2_t2.json"
+   },
+   "note": "pair-level verdict only; threshold chosen on val_sample200 (not held out for the LLM); test_TP is a subset of test_T"
+  }
+ },
+ "RQ2": {
+  "dev": {
+   "all": {
+    "pairs": 1225,
+    "configs": {
+     "full": {
+      "Acc.B": 0.6816,
+      "P_C": 835,
+      "P_V": 130,
+      "P_B": 245,
+      "P_R": 15,
+      "patched_flag_rate": 0.1184,
+      "ci95_cve_cluster": [
+       0.6454,
+       0.7189
+      ]
+     },
+     "full_noTrackA": {
+      "Acc.B": 0.3527,
+      "P_C": 432,
+      "P_V": 536,
+      "P_B": 242,
+      "P_R": 15,
+      "patched_flag_rate": 0.4498,
+      "ci95_cve_cluster": [
+       0.308,
+       0.3988
+      ]
+     },
+     "generic": {
+      "Acc.B": 0.382,
+      "P_C": 468,
+      "P_V": 124,
+      "P_B": 616,
+      "P_R": 17,
+      "patched_flag_rate": 0.1151,
+      "ci95_cve_cluster": [
+       0.3458,
+       0.4226
+      ]
+     },
+     "generic_noTrackA": {
+      "Acc.B": 0.0612,
+      "P_C": 75,
+      "P_V": 525,
+      "P_B": 605,
+      "P_R": 20,
+      "patched_flag_rate": 0.4449,
+      "ci95_cve_cluster": [
+       0.0453,
+       0.0792
+      ]
+     },
+     "specialised": {
+      "Acc.B": 0.3527,
+      "P_C": 432,
+      "P_V": 8,
+      "P_B": 785,
+      "P_R": 0,
+      "patched_flag_rate": 0.0065,
+      "ci95_cve_cluster": [
+       0.3079,
+       0.3983
+      ]
+     }
+    },
+    "factorial_2x2": {
+     "main_effect_specialised": {
+      "point": 0.2955,
+      "ci95_cve_cluster": [
+       0.2516,
+       0.3407
+      ]
+     },
+     "main_effect_trackA": {
+      "point": 0.3249,
+      "ci95_cve_cluster": [
+       0.2904,
+       0.3615
+      ]
+     },
+     "interaction": {
+      "point": 0.0082,
+      "ci95_cve_cluster": [
+       0.003,
+       0.0152
+      ]
+     },
+     "specialised_given_trackA": {
+      "point": 0.2996,
+      "ci95_cve_cluster": [
+       0.256,
+       0.3444
+      ]
+     },
+     "specialised_given_noTrackA": {
+      "point": 0.2914,
+      "ci95_cve_cluster": [
+       0.2479,
+       0.3371
+      ]
+     },
+     "trackA_given_specialised": {
+      "point": 0.329,
+      "ci95_cve_cluster": [
+       0.2932,
+       0.3664
+      ]
+     },
+     "trackA_given_generic_only": {
+      "point": 0.3208,
+      "ci95_cve_cluster": [
+       0.2863,
+       0.3573
+      ]
+     }
+    }
+   }
+  },
+  "val": {
+   "all": {
+    "pairs": 1031,
+    "configs": {
+     "full": {
+      "Acc.B": 0.0252,
+      "P_C": 26,
+      "P_V": 403,
+      "P_B": 572,
+      "P_R": 30,
+      "patched_flag_rate": 0.42,
+      "ci95_cve_cluster": [
+       0.0137,
+       0.0403
+      ]
+     },
+     "full_noTrackA": {
+      "Acc.B": 0.0252,
+      "P_C": 26,
+      "P_V": 407,
+      "P_B": 569,
+      "P_R": 29,
+      "patched_flag_rate": 0.4229,
+      "ci95_cve_cluster": [
+       0.0137,
+       0.0403
+      ]
+     },
+     "generic": {
+      "Acc.B": 0.0252,
+      "P_C": 26,
+      "P_V": 403,
+      "P_B": 572,
+      "P_R": 30,
+      "patched_flag_rate": 0.42,
+      "ci95_cve_cluster": [
+       0.0137,
+       0.0403
+      ]
+     },
+     "generic_noTrackA": {
+      "Acc.B": 0.0252,
+      "P_C": 26,
+      "P_V": 407,
+      "P_B": 569,
+      "P_R": 29,
+      "patched_flag_rate": 0.4229,
+      "ci95_cve_cluster": [
+       0.0137,
+       0.0403
+      ]
+     },
+     "specialised": {
+      "Acc.B": 0.0048,
+      "P_C": 5,
+      "P_V": 6,
+      "P_B": 1020,
+      "P_R": 0,
+      "patched_flag_rate": 0.0058,
+      "ci95_cve_cluster": [
+       0.001,
+       0.0111
+      ]
+     }
+    },
+    "factorial_2x2": {
+     "main_effect_specialised": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "main_effect_trackA": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "interaction": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "specialised_given_trackA": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "specialised_given_noTrackA": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "trackA_given_specialised": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "trackA_given_generic_only": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  "test_T": {
+   "all": {
+    "pairs": 1159,
+    "configs": {
+     "full": {
+      "Acc.B": 0.0121,
+      "P_C": 14,
+      "P_V": 464,
+      "P_B": 672,
+      "P_R": 9,
+      "patched_flag_rate": 0.4081,
+      "ci95_cve_cluster": [
+       0.0059,
+       0.0201
+      ]
+     },
+     "full_noTrackA": {
+      "Acc.B": 0.0121,
+      "P_C": 14,
+      "P_V": 465,
+      "P_B": 671,
+      "P_R": 9,
+      "patched_flag_rate": 0.409,
+      "ci95_cve_cluster": [
+       0.0059,
+       0.0201
+      ]
+     },
+     "generic": {
+      "Acc.B": 0.0121,
+      "P_C": 14,
+      "P_V": 463,
+      "P_B": 673,
+      "P_R": 9,
+      "patched_flag_rate": 0.4072,
+      "ci95_cve_cluster": [
+       0.0059,
+       0.0201
+      ]
+     },
+     "generic_noTrackA": {
+      "Acc.B": 0.0121,
+      "P_C": 14,
+      "P_V": 464,
+      "P_B": 672,
+      "P_R": 9,
+      "patched_flag_rate": 0.4081,
+      "ci95_cve_cluster": [
+       0.0059,
+       0.0201
+      ]
+     },
+     "specialised": {
+      "Acc.B": 0.0043,
+      "P_C": 5,
+      "P_V": 11,
+      "P_B": 1143,
+      "P_R": 0,
+      "patched_flag_rate": 0.0095,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0104
+      ]
+     }
+    },
+    "factorial_2x2": {
+     "main_effect_specialised": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "main_effect_trackA": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "interaction": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "specialised_given_trackA": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "specialised_given_noTrackA": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "trackA_given_specialised": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "trackA_given_generic_only": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "test_TP_subset": {
+    "pairs": 271,
+    "configs": {
+     "full": {
+      "Acc.B": 0.0148,
+      "P_C": 4,
+      "P_V": 112,
+      "P_B": 151,
+      "P_R": 4,
+      "patched_flag_rate": 0.428,
+      "ci95_cve_cluster": [
+       0.0032,
+       0.0325
+      ]
+     },
+     "full_noTrackA": {
+      "Acc.B": 0.0148,
+      "P_C": 4,
+      "P_V": 112,
+      "P_B": 151,
+      "P_R": 4,
+      "patched_flag_rate": 0.428,
+      "ci95_cve_cluster": [
+       0.0032,
+       0.0325
+      ]
+     },
+     "generic": {
+      "Acc.B": 0.0148,
+      "P_C": 4,
+      "P_V": 112,
+      "P_B": 151,
+      "P_R": 4,
+      "patched_flag_rate": 0.428,
+      "ci95_cve_cluster": [
+       0.0032,
+       0.0325
+      ]
+     },
+     "generic_noTrackA": {
+      "Acc.B": 0.0148,
+      "P_C": 4,
+      "P_V": 112,
+      "P_B": 151,
+      "P_R": 4,
+      "patched_flag_rate": 0.428,
+      "ci95_cve_cluster": [
+       0.0032,
+       0.0325
+      ]
+     },
+     "specialised": {
+      "Acc.B": 0.0148,
+      "P_C": 4,
+      "P_V": 5,
+      "P_B": 262,
+      "P_R": 0,
+      "patched_flag_rate": 0.0185,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0395
+      ]
+     }
+    },
+    "factorial_2x2": {
+     "main_effect_specialised": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "main_effect_trackA": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "interaction": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "specialised_given_trackA": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "specialised_given_noTrackA": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "trackA_given_specialised": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     },
+     "trackA_given_generic_only": {
+      "point": 0.0,
+      "ci95_cve_cluster": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  }
+ }
+}

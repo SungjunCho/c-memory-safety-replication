@@ -1,0 +1,64 @@
+{
+ "split": "test_T",
+ "split_sha256": "ce22fa984f4675e287e039e0a69835a994520cf4522e168a11fe6cef07687220",
+ "pairs_in_file": 1159,
+ "functions_scored": 2318,
+ "systems": {
+  "mvam_v1164": {
+   "pairs": 1159,
+   "Acc.B": 0.0121,
+   "P_C": 14,
+   "P_V": 464,
+   "P_B": 672,
+   "P_R": 9,
+   "F1": 0.453,
+   "patched_flag_rate": 0.4081,
+   "cve_cluster_ci95": [
+    0.006,
+    0.0202
+   ]
+  },
+  "cppcheck": {
+   "pairs": 1159,
+   "Acc.B": 0.006,
+   "P_C": 7,
+   "P_V": 5,
+   "P_B": 1146,
+   "P_R": 1,
+   "F1": 0.02,
+   "patched_flag_rate": 0.0052,
+   "cve_cluster_ci95": [
+    0.0009,
+    0.0127
+   ]
+  },
+  "flawfinder": {
+   "pairs": 1159,
+   "Acc.B": 0.0017,
+   "P_C": 2,
+   "P_V": 168,
+   "P_B": 988,
+   "P_R": 1,
+   "F1": 0.227,
+   "patched_flag_rate": 0.1458,
+   "cve_cluster_ci95": [
+    0.0,
+    0.0046
+   ]
+  },
+  "semgrep": {
+   "pairs": 1159,
+   "Acc.B": 0.0173,
+   "P_C": 20,
+   "P_V": 197,
+   "P_B": 941,
+   "P_R": 1,
+   "F1": 0.276,
+   "patched_flag_rate": 0.1708,
+   "cve_cluster_ci95": [
+    0.0,
+    0.0421
+   ]
+  }
+ }
+}

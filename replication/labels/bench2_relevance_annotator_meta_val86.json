@@ -1,0 +1,26 @@
+{
+ "recorded": "2026-10-27 16:08 (UTC+9)",
+ "label_sets": {
+  "_assistant2": {
+   "annotator": "human (single annotator, first round)",
+   "source_of_identity": "researcher's statement in the project log, 2026-10-27 16:08",
+   "file_name_note": "the suffix _assistant2 is historical; the sheets are kept unchanged under that name",
+   "sha256_prefix": {"warning_sheet": "7ee74f2213e593d7", "function_sheet": "2ef1f64da35f59a7"},
+   "sheet_files_last_written": "2026-10-27 15:06 (UTC+9)",
+   "ann_date": "2026-10-27",
+   "commit_context_checked_Y": 17,
+   "role": "primary labels for RQ3"
+  },
+  "_assistant2_adj": {
+   "annotator": "human first round plus 2 warning-label corrections proposed by the AI assistant at the annotator's request",
+   "log": "bench2_relevance_adjudication_log_val86_assistant2.json",
+   "role": "adjudicated labels, reported next to the original"
+  },
+  "_assistant": {
+   "annotator": "AI assistant (not human; auxiliary only)",
+   "role": "auxiliary; never used for kappa"
+  }
+ },
+ "exposure_before_human_labels": "Before labelling, the annotator had seen the aggregate AI-auxiliary results of set 1 in the project log (warning counts 23/117/23, conservative presence 0.148 and the spatial-vs-relevance counts), not the per-warning AI labels. Whether the _assistant CSV was opened is not recorded. To be stated in Threats to Validity.",
+ "reliability_plan": "intra-rater fallback: blind re-label of 22 functions / 52 warnings (results/relabel_val86_25pct/), not before 2026-11-10; script intra_rater_agreement.py"
+}

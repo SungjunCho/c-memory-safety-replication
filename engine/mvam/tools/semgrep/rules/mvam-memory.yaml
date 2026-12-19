@@ -1,0 +1,113 @@
+rules:
+  - id: mvam.strcpy
+    languages: [c, cpp]
+    message: "Unbounded strcpy — stack/heap BOF risk (CWE-120)"
+    severity: ERROR
+    pattern: strcpy($DST, $SRC)
+
+  - id: mvam.gets
+    languages: [c, cpp]
+    message: "gets() — no bounds (CWE-242)"
+    severity: ERROR
+    pattern: gets($BUF)
+
+  - id: mvam.sprintf-no-fmt
+    languages: [c, cpp]
+    message: "sprintf with user buffer — format/overflow risk (CWE-120)"
+    severity: WARNING
+    pattern: sprintf($BUF, $FMT, ...)
+
+  - id: mvam.strcat
+    languages: [c, cpp]
+    message: "Unbounded strcat (CWE-120)"
+    severity: ERROR
+    pattern: strcat($DST, $SRC)
+
+  - id: mvam.scanf-unbounded
+    languages: [c, cpp]
+    message: "scanf without field width — overflow risk"
+    severity: WARNING
+    pattern: scanf($FMT, ...)
+
+  - id: mvam.free-then-use
+    languages: [c, cpp]
+    message: "Possible UAF — dereference after free()"
+    severity: ERROR
+    pattern-either:
+      - pattern: |
+          free($PTR);
+          ...
+          $FUN(..., $PTR, ...);
+      - pattern: |
+          free($PTR);
+          ...
+          *$PTR;
+
+  - id: mvam.double-free
+    languages: [c, cpp]
+    message: "Double free risk (CWE-415)"
+    severity: ERROR
+    pattern: |
+      free($X);
+      ...
+      free($X);
+
+  - id: mvam.sscanf-unbounded
+    languages: [c, cpp]
+    message: "sscanf without field width — overflow risk (CWE-120)"
+    severity: WARNING
+    pattern: sscanf($FMT, ...)
+
+  - id: mvam.iov-free-no-null
+    languages: [c, cpp]
+    message: "free/qemu_vfree on iov_base without null guard (CWE-119)"
+    severity: ERROR
+    pattern: qemu_vfree($R.iov.iov_base)
+
+  - id: mvam.access-ok-no-bound
+    languages: [c, cpp]
+    message: "access_ok without apparent length bound (CWE-125)"
+    severity: WARNING
+    pattern: access_ok($ARGS)
+
+  - id: mvam.av-copy-plane-linesize
+    languages: [c, cpp]
+    message: "av_image_copy_plane loop without linesize check (CWE-119)"
+    severity: WARNING
+    pattern: av_image_copy_plane($ARGS)
+
+  - id: mvam.php-zend-stringl
+    languages: [c, cpp]
+    message: "PHP add_assoc_stringl after zend_parse (CWE-119)"
+    severity: WARNING
+    pattern: add_assoc_stringl($ARGS)
+
+  - id: mvam.stack-ptr-fill
+    languages: [c, cpp]
+    message: "Unbounded stack pointer fill (*p++ = *s++) (CWE-787)"
+    severity: WARNING
+    pattern: "*$PTMP++ = *$SRC++"
+
+  - id: mvam.bytestream-get
+    languages: [c, cpp]
+    message: "bytestream2_get without bytes_left check (CWE-125)"
+    severity: WARNING
+    pattern: bytestream2_get_$FN($ARGS)
+
+  - id: mvam.ffmpeg-loop-linesize
+    languages: [c, cpp]
+    message: "FFmpeg plane loop without linesize check (CWE-119)"
+    severity: WARNING
+    pattern: for ($I = 0; $COND; $I++) ...
+
+  - id: mvam.http-read-len
+    languages: [c, cpp]
+    message: "http_read with computed length (CWE-787)"
+    severity: WARNING
+    pattern: http_read_stream_all($H, $BUF, $LEN)
+
+  - id: mvam.printf-user-fmt
+    languages: [c, cpp]
+    message: "User-controlled format string (CWE-134)"
+    severity: ERROR
+    pattern: printf($FMT)

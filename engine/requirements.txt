@@ -1,0 +1,4 @@
+pydantic==2.13.4
+pydantic-settings==2.14.1
+flawfinder==2.0.20
+semgrep==1.168.0

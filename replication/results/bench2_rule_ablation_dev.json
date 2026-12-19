@@ -1,0 +1,67 @@
+{
+ "split": "dev",
+ "configs": {
+  "full": {
+   "Acc.B": 0.6816,
+   "P_C": 835,
+   "P_V": 130,
+   "P_B": 245,
+   "P_R": 15
+  },
+  "full_noTrackA": {
+   "Acc.B": 0.3527,
+   "P_C": 432,
+   "P_V": 536,
+   "P_B": 242,
+   "P_R": 15
+  },
+  "generic": {
+   "Acc.B": 0.382,
+   "P_C": 468,
+   "P_V": 124,
+   "P_B": 616,
+   "P_R": 17
+  },
+  "generic_noTrackA": {
+   "Acc.B": 0.0612,
+   "P_C": 75,
+   "P_V": 525,
+   "P_B": 605,
+   "P_R": 20
+  },
+  "specialised": {
+   "Acc.B": 0.3527,
+   "P_C": 432,
+   "P_V": 8,
+   "P_B": 785,
+   "P_R": 0
+  }
+ },
+ "tracked_spatially_unmatched_P_C": {
+  "pairs": 357,
+  "full": {
+   "P_C": 357
+  },
+  "full_noTrackA": {
+   "P_V": 245,
+   "P_C": 112
+  },
+  "generic": {
+   "P_C": 255,
+   "P_B": 102
+  },
+  "generic_noTrackA": {
+   "P_V": 243,
+   "P_B": 102,
+   "P_C": 12
+  },
+  "specialised": {
+   "P_C": 123,
+   "P_B": 234
+  }
+ },
+ "transitions_full_to_noTrackA": {
+  "P_B->P_V": 3,
+  "P_C->P_V": 403
+ }
+}

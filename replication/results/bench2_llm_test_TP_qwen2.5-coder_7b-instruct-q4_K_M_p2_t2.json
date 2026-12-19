@@ -1,0 +1,21 @@
+{
+ "backend": "ollama",
+ "model": "qwen2.5-coder:7b-instruct-q4_K_M",
+ "prompt_version": "p2",
+ "threshold": 2,
+ "split": "test_T",
+ "subset": "test_TP",
+ "pairs": 271,
+ "Acc.B": 0.0295,
+ "P_C": 8,
+ "P_V": 222,
+ "P_B": 35,
+ "P_R": 6,
+ "patched_flag_rate": 0.8413,
+ "cve_cluster_ci95": [
+  0.0101,
+  0.0526
+ ],
+ "unparseable": 0,
+ "truncated": 15
+}

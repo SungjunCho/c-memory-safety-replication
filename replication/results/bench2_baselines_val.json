@@ -1,0 +1,63 @@
+{
+ "split": "val",
+ "pairs_in_file": 1031,
+ "functions_scored": 2062,
+ "systems": {
+  "mvam_v1164": {
+   "pairs": 1031,
+   "Acc.B": 0.0252,
+   "P_C": 26,
+   "P_V": 403,
+   "P_B": 572,
+   "P_R": 30,
+   "F1": 0.453,
+   "patched_flag_rate": 0.42,
+   "cve_cluster_ci95": [
+    0.0135,
+    0.0407
+   ]
+  },
+  "cppcheck": {
+   "pairs": 1031,
+   "Acc.B": 0.0087,
+   "P_C": 9,
+   "P_V": 8,
+   "P_B": 1014,
+   "P_R": 0,
+   "F1": 0.032,
+   "patched_flag_rate": 0.0078,
+   "cve_cluster_ci95": [
+    0.0,
+    0.0276
+   ]
+  },
+  "flawfinder": {
+   "pairs": 1031,
+   "Acc.B": 0.0058,
+   "P_C": 6,
+   "P_V": 139,
+   "P_B": 884,
+   "P_R": 2,
+   "F1": 0.22,
+   "patched_flag_rate": 0.1368,
+   "cve_cluster_ci95": [
+    0.0017,
+    0.0127
+   ]
+  },
+  "semgrep": {
+   "pairs": 1031,
+   "Acc.B": 0.0068,
+   "P_C": 7,
+   "P_V": 158,
+   "P_B": 864,
+   "P_R": 2,
+   "F1": 0.243,
+   "patched_flag_rate": 0.1552,
+   "cve_cluster_ci95": [
+    0.0006,
+    0.0183
+   ]
+  }
+ }
+}

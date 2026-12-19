@@ -1,0 +1,3552 @@
+{
+ "rules": [
+  {
+   "rule": "abs-magnitude-no-int32-min",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "aead-assoc-plus-auth-tag",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "aio-iov-len-from-ki-left",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "alloc-size-no-sizeof",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "alloca-escape",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 4,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "allocator-free-no-null-guard",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ap4-atom-settype-no-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ap4-hvcc-seq-params-loop",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ap4-substream-size-derived",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "arp-addr-direct-ipaddr-string",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "arpt-unconditional-addr-of-arp",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "arpt-unconditional-addr-of-ip",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "arpt-unconditional-addr-of-ipv6",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "array-shift-after-resize",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "assert-buffer-no-reporter",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "assert-occ-ge-codep-length",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "atts-preinc-in-cond",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "avframe-data-loop-no-linesize",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "avio-filesize-assign-neg1",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 4,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "avio-off-strtoll-no-overflow-guard",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bad-source-malloc-noguard",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bb-free-no-unlink-prev",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bee-ft-in-start-no-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bgp-tlv-length-sub-unbounded",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "big-key-init-no-crypto",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bio-write-obj-txt-len",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bitmap-count-uint16-mul2",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bittok-snprintf-no-space-left",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "blowfish-len-mod12-missing",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bmp-size-no-intmax-padding",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "boost-transform-width-b64",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bounds-arithmetic-flip",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 6,
+    "val": 2,
+    "test_T": 8
+   }
+  },
+  {
+   "rule": "bpf-adj-branches-3arg-no-probe",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bpf-adj-branches-void-no-probe",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bplist-object-size-no-offset-bound",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "buffer-overread-size",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "buffer-underread",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "buffer-underwrite",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "bytestream-no-left-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 6,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "caf-chan-no-chunk-cap",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "cdc-union-buflen-no-sizeof",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "cdf-assert-sec-size-inline",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "cdf-clsid-direct-mime",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "cdf-d-storage-uuid-lt0",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "cdk-nread-uninitialized",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "cdk-read-old-length-no-eof",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ceph-ticket-out-dbuf",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ceph-x-decrypt-obuf-no-alloc",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ceph-x-decrypt-reply-direct",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "char-star-name-uninit",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "check-after-use",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 14,
+    "val": 3,
+    "test_T": 8
+   }
+  },
+  {
+   "rule": "check-anon-kdc-client",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "checked-xcalloc-mul-no-overflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "checked-xmalloc-single-size",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ci-keyring-key-chain-deref",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "clear-page-dirty-for-io",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "cms-allocate-dataset-no-cap",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "color-primaries-unspecified",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "conversion-len-unbounded",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "copy-to-user-len-no-count-min",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "cosine-pkt-len-eq-neg1",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "create-spnego-ctx-assign",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "crypto-ahash-export",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "crypto-alg-internal-mask",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "crypto-alg-internal-type",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "curl-multi-cleanup-no-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "cursor-advance-no-end",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "dec-zone-nr-file-pages",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "default-memory-no-wavm-assert",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "defuse-tainted-allocsize",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 81,
+    "val": 94,
+    "test_T": 70
+   }
+  },
+  {
+   "rule": "defuse-tainted-copy",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 266,
+    "val": 258,
+    "test_T": 317
+   }
+  },
+  {
+   "rule": "defuse-tainted-index",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 47,
+    "val": 49,
+    "test_T": 106
+   }
+  },
+  {
+   "rule": "defuse-tainted-read-len",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 59,
+    "val": 16,
+    "test_T": 104
+   }
+  },
+  {
+   "rule": "delete-non-heap",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 2,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "dff-numchannels-no-upper-cap",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "diseqc-msglen-no-sizeof-msg",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "div-by-zero",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 96,
+    "val": 218,
+    "test_T": 242
+   }
+  },
+  {
+   "rule": "dnp3-no-pkt-length-guard",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "double-free",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 8,
+    "val": 20,
+    "test_T": 5
+   }
+  },
+  {
+   "rule": "dref-box-new-no-add-dump",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "dvb-usbv2-disconnect-uaf-dev",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "eap-print-no-nd-tcheck-bits",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "edit-and-dead-leaf-combined",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "err-ptr-deref",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 32,
+    "val": 14,
+    "test_T": 14
+   }
+  },
+  {
+   "rule": "extract-16bits-no-nd-tcheck-bits",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "f2fs-grab-extent-tree",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "f2fs-i-ext-len",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "f2fs-may-extent-tree",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "fc-bit6-not-set",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ffalign-width-mul3-overflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ffmpeg-linesize-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ffmpeg-loop-no-linesize",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 8,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "file-pstring-clamp-no-len-size",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "fixed-array-index-unbounded",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 2,
+    "test_T": 2
+   }
+  },
+  {
+   "rule": "fixed-stack-fgetc-no-grow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "fl6-update-dst-np-opt",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 5,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "flac-read-loop-frame-not-nulled",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "flac-remain-mod-channels-missing",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "fmt-prepare-int-buffer-charptr-result",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "for-limit-unbounded-index",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 90,
+    "val": 146,
+    "test_T": 244
+   }
+  },
+  {
+   "rule": "fprintf-sgfpw-httpinf-unbounded",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "free-ep-req-no-buf-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "free-non-heap",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "free-void-ptr-no-null-check",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "freestmt-address-of-arg",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "fscanf-n-percent-s-buff",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "futex-signal-pending-brace",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "gd-fill-border-no-color-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "gd-style-copy-no-setstyle",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "gd-webp-encode-free-out",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "get-page-refcount-no-overflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ghidra-null-page",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ghidra-oob-read",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ghidra-oob-write",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 14,
+    "val": 2,
+    "test_T": 12
+   }
+  },
+  {
+   "rule": "git-finish-object-path-component",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "git-index-entry-size-zero-only",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "git-index-no-strip-path-cap",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "git-mark-object-strbuf-path",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "git-path-name-component",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "gpsd-recv-line-pos-no-remain",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "gss-remain-zero-check-missing",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "header-gets-no-bump-alloc",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "hhvm-mb-free-return-list",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "hid-blength-no-sizeof-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "hid-rdesc-rsize-ge-107",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "hid-rsize-off-by-one",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 4,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "hmi-parse-unused-size",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "hns-sset-count-no-priv-flags",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 4,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "http-read-offbyone",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "huffman-send-no-maxoffset",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "i8042-exists-no-spinlock",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "iakerb-ctx-handle-cast",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "icu-len-overflow-reuse",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ikev1-attr-print-ep-min",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "image-dim-mul-overflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "image-inmem-true",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "imagemagick-pg-fscanf-unbounded",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "imagemagick-row-bytes-or-8000",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "inc-zone-nr-file-pages",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "inet6-xchg-opt",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "init-get-bits8-unchecked",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "int-overflow-alloc",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 6,
+    "val": 13,
+    "test_T": 4
+   }
+  },
+  {
+   "rule": "int-overflow-arith",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 5,
+    "val": 0,
+    "test_T": 2
+   }
+  },
+  {
+   "rule": "int-underflow-arith",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 29,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ion-handle-validate",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ip-optprint-route-unchecked",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ipv6-np-opt-ne-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ipv6-txopt-no-refcount",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ipv6-txopt-sock-kfree-s",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "is-print-str-i-continue",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "isdigit-p7-no-uchar-cast",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "isdigit-string-no-uchar-cast",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "isis-print-id-no-sysid-len",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "isoclns-print-dup-length",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "isoclns-print-snapend",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "isoclns-print-with-caplen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 9,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "isupper-or-isdigit-star-s",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "iw-get-ui32-from-d4",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jas-bufbase-cast",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jas-pirlvl-bare-one-shift",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jas-roi-mask-bare-shift",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 2,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jas-stream-read-len-uncast",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jas-stream-tell-len-uncast",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jasper-int-rowstep-not-matind",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 5,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jasper-size-gt-max-size-only",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jasper-ulonglong-tmp-unprefixed",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 4,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jbd2-journal-stop-err-assign",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jbig-memcpy-getsize-unbounded",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jpeg-ppm-toolarge-no-outofrange",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "jsv-addname-no-root-helper",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "kcontrol-count-loop-unbounded",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "kiocb-private-null-assign",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "kmalloc-no-init",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 10,
+    "val": 7,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "kmalloc-sizeof-mul-no-array",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "kstrtoul-tpgt-uint-max",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "kvm-end-gfn-size-pageshift",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "kvm-pin-pages-raw-pagesize",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "kzalloc-mul-no-kcalloc",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "l-strnstart-err",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "l-strnstart-no-nd-tcheck",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "l-strnstart-rpy",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "l2cap-retrans-timeout",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "l2tp-avp-helper-call-no-length",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "l2tp-avp-length-unchecked",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "l2tp-avp-print-no-length",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "leptonica-l-buf-size-typo",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 9,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "lexer-macro-input-unvalidated",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "lh-char-hash-no-random-seed",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "linenum-len-gt-sz",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "lmp-print-signed-tlen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "lua-unpack-pos-size-overflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "lzo-have-op-plus-arity",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "m-stop-vma-no-is-err",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mb-split-while-onig",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mbufpos-eq-not-ge-contentlen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mcs-in-uint8s-no-s-check-rem",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mdmp-directory-ptr-cast-no-read",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "memcpy-type-overrun",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 2,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "memcpy-var-len-unbounded",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 11,
+    "val": 12,
+    "test_T": 26
+   }
+  },
+  {
+   "rule": "memory-leak",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 22,
+    "val": 22,
+    "test_T": 46
+   }
+  },
+  {
+   "rule": "mrb-class-walk-no-mid-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mrb-clone-flags-assign",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mrb-fiber-len-stend",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mrb-io-fptr-get-after-free",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "msg-maxsize-cursize-lt4",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "msndmidi-head-no-size-guard",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mul-buffer-size",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mutt-from-base64-no-olen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mutt-from-base64-no-sizeof",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "mysql-to-perl-buffer-type",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nameutf8-len-prefix-eq-strlen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nanopb-allocsize-direct-compare",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nblocks-intmax-no-sizeof",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nd-print-buf-index-no-tcheck",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nd-tcheck-ip6f-offlg",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nd-tcheck-star-ext",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nfs4-acl-copy-no-buflen-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nla-nested-no-len-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 5,
+    "val": 0,
+    "test_T": 4
+   }
+  },
+  {
+   "rule": "node-flags-write-through",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nsc-encode-no-context-guard",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nsc-plane-buffers-no-length",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "nsc-rle-no-plane-buf-len",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ntlmssp-negotiate-no-seal",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 2
+   }
+  },
+  {
+   "rule": "null-deref",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 505,
+    "val": 1089,
+    "test_T": 758
+   }
+  },
+  {
+   "rule": "null-iov-free",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "o2nm-cluster-from-node-assign",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "o2nm-cluster-no-null-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ocaml-int-val-trunc",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "ocaml-intern-int-val-field",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "odbc-desc-count-no-neg-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "off-by-one-compare",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "off-by-one-loop",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 19,
+    "val": 10,
+    "test_T": 52
+   }
+  },
+  {
+   "rule": "oob-read",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 605,
+    "val": 693,
+    "test_T": 739
+   }
+  },
+  {
+   "rule": "oob-write",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 93,
+    "val": 168,
+    "test_T": 179
+   }
+  },
+  {
+   "rule": "openjpeg-l-data-size-no-plus1",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "opensc-cache-list-no-buflen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "opt-len-mp-dss",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "oz-unit-size-no-len-sizeof",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "page-swapcache-backed",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "param-arrow-only-return-no-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "parse-field-no-nd-ttest",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "parse-int-digit-no-overflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "parse-int-no-error-code",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "parse-namevalue-no-memset",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 2,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "parser-cursor-unbound",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "parser-heap-marker-unbounded",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "parser-size-underflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 4
+   }
+  },
+  {
+   "rule": "path-strchr-slash-no-kmaxargs",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pcrypt-instance-ctx",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pfb-isspace-q-brace-copy",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pgtypes-date-no-maxdatelen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pgtypes-strlen-ge-sizeof-lowstr",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "php-len-reassign-reuse",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "php-return-stringl-flen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "php-zend-len-reuse",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pickle-memo-ssize-overflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pickle-pyssize-i-memo-loop",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pimv2-addr-print-no-len",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pmd-large-pse-and-present",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pmd-present-without-pse",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "png-row-factor-no-sizet-cast",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pointer-deref-add-unbounded",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pointer-len-copy-unbounded",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "pool-strdup-strcpy-after-strlen-alloc",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "proc-kern-mount-data",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "qopen-seek-offset-method",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "quote-dlen-no-null-room",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "radiotap-no-max-length-sizeof",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "rdata-rbuf-free-no-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "rdma-device-deref-no-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "rdp-token-direct-out-uint8p",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "realloc-loss",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 1,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "realloc-mul-no-overflow",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "realloc2-mul-no-overflow",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "recursive-copy-alias",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "recursive-copy-double-free",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "rfcomm-channel-assign-no-bound",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "rle-while-no-width-bound",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "rpki-rtr-pdu-no-nd-tcheck-bits",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "rsa-filesize-no-stack-cap",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "rtadv-recv-bufsiz-not-sizeof",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "scale-lt0-bc-precision",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 8,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "scale-neg-no-int32-min",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "scsi-emulate-command-iov-base",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "scsi-emulate-outbuf-no-xfer-cap",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "scsi-outbuf-xfer-unbounded",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sec-size-i-plus4",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "securehandle-bitnot-null-deref",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sg-init-direct-buf-no-kmemdup",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sigev-notify-not-none",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sigev-thread-id-and",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "signed-length-bypass",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 29,
+    "val": 25,
+    "test_T": 33
+   }
+  },
+  {
+   "rule": "signed-size-noguard",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "silf-truthy-no-null-fail",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "skb-append-datato-frags-err-assign",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "skb-dev-flags-no-null-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "skcipher-accept-private-no-has-key",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "skcipher-bind-raw-alloc",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "skcipher-private-as-tfm",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "skcipher-request-free-raw",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "smb-fsop-commit-of",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "snd-ctl-notify-kctl-id",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sndfile-signed-sizeof-bound",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 12,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sock-pass-testbit-ternary",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "spnego-context-passthru-no-sc-cast",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 23,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sql-desc-count-value-lt0",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sql-desc-param-type-ne-input",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "squash-read-fragment-table",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "squash-read-uids-guids",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "squashfs-exports-vla",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sscanf-unbounded",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 5,
+    "val": 10,
+    "test_T": 3
+   }
+  },
+  {
+   "rule": "stack-ptr-unbounded-fill",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 2,
+    "test_T": 2
+   }
+  },
+  {
+   "rule": "str-len-gt-intmax-only",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "strcpy-url-no-strlen-sizeof",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "strdup-assign-no-null-check",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "strdup-strcpy-after-strlen-malloc",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "stream-length-unvalidated",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "stream-macro-read-no-bound",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "stream-read-no-left-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 4
+   }
+  },
+  {
+   "rule": "strlen-ge-sizeof-lowstr",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "strncat-params-len-as-n",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "strncpy-no-null-term",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 8,
+    "val": 14,
+    "test_T": 8
+   }
+  },
+  {
+   "rule": "sud-directory-no-null-on-err",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "sycc-uint-dim-mul-overflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "syscall-nr-no-nr-syscalls",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 4,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tainted-allocsize",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tainted-copy",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tainted-index",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tainted-index-read",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 2,
+    "test_T": 2
+   }
+  },
+  {
+   "rule": "tainted-index-write",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 4,
+    "test_T": 2
+   }
+  },
+  {
+   "rule": "tainted-read-len",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tcp-opt-len-12-th-syn-only",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tcpdump-dissector-no-tcheck",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 5,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tcpdump-opt-len-sub-sizeof-u32",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tcpdump-print-no-goto-trunc",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 6,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tee-attr-mul-no-overflow",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "temp-buffer-ffffff00",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "temp-buffer-lt-0x120",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "temp-buffer-lt-0x130",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tg3-fw-ver-strncat-no-sizeof",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tiff-close-no-tif-data",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tiff-col-loop-no-colb-bound",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tiff-hordiff-no-stride-mod-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tiff-predictor-assert-not-error",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 4,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tiff-predictor-decode-assert-not-error",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tiff-predictor-s-loop-no-row-bound",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tiff-wp-ip-add-n-minus1-no-stride",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tiff-wp-stride-mask-no-diff-clamp",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tilemap-mul-no-overflow-check",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "timer-might-cancel-else-branch",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "timer-overrun-last-raw",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "timescale-no-channels-guard",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "timr-it-overrun-unsigned-cast",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "to-r-null-term-at-to-len-minus1",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "toctou-macro",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tpgt-gt-not-ge-tl-tpgs",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "tr-free-sorted-via-addr-cmp",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "udf-maptable-no-blocksize-bound",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "udf-symlink-no-blocksize-cap",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "unbounded-copy-loop",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "uncapped-length-memset",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "unchecked-malloc-deref",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 52,
+    "val": 29,
+    "test_T": 21
+   }
+  },
+  {
+   "rule": "unchecked-param-deref",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 264,
+    "val": 295,
+    "test_T": 226
+   }
+  },
+  {
+   "rule": "uncontrolled-format",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "uninit-iov-buffer",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 4,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "uninit-var-use",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 25,
+    "val": 18,
+    "test_T": 36
+   }
+  },
+  {
+   "rule": "unregister-pernet-sctp-net-ops",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "unserialize-cursor-unbound",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "usb-control-no-dma-safe-buf",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 4,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "usbcons-port0-no-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "use-after-free",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 26,
+    "val": 38,
+    "test_T": 48
+   }
+  },
+  {
+   "rule": "utf8s-to-utf16s-no-size-limit",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "vim-pty-pipe-create-unguarded",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "virtio-iov-len-not-qiov-size",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "vorbis-residue-no-actual-size",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "vstart-add-vn-aux-unbounded",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "vterm-screen-malloc-no-null",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "wasm-data-entries-no-buflen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "wasm-module-magic-no-size",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "wasm-payload-data-plus-const-gt-buflen",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "wasm-while-i-len-r-count",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "wb-prep-no-nd-ttest",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "weak-prng",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "while-index-unbounded",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 58,
+    "val": 45,
+    "test_T": 93
+   }
+  },
+  {
+   "rule": "while-isspace-signed-deref",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 2,
+    "val": 3,
+    "test_T": 2
+   }
+  },
+  {
+   "rule": "writeborder-max-lz-match-plus3",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "wrong-struct-field",
+   "kind": "generic",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 2,
+    "test_T": 2
+   }
+  },
+  {
+   "rule": "wsctx-readbuflen-no-null-guard",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "xfs-iget-imode0",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "xtables-sizeof-no-next-offset",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 3,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "zend-ini-strlen-len",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "zgfx-cbsegment-init-minus1",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "zgfx-signed-extra-uninit",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 0,
+    "val": 0,
+    "test_T": 0
+   }
+  },
+  {
+   "rule": "zlib-last-lit-matches-zero-assign",
+   "kind": "specialised",
+   "fires_full_config": {
+    "dev": 1,
+    "val": 0,
+    "test_T": 0
+   }
+  }
+ ],
+ "n_generic": 70,
+ "n_specialised": 324
+}

@@ -1,0 +1,454 @@
+{
+ "meta": {
+  "bootstrap": "CVE-cluster within cohort, B=2000, seed=42, percentile",
+  "status": "exploratory / post hoc (BENCH2_PROTOCOL_v0.4)",
+  "note": "binomial p treats pairs as independent; reference only"
+ },
+ "RQ1_discordant": {
+  "dev": {
+   "mvam_v1164": {
+    "all": {
+     "pairs": 1225,
+     "P_C": 835,
+     "P_R": 15,
+     "discordant_share": 0.6939,
+     "discordant_share_ci95": [
+      0.6582,
+      0.7314
+     ],
+     "net_discrimination": 0.6694,
+     "net_discrimination_ci95": [
+      0.6318,
+      0.7084
+     ],
+     "binomial_p_reference_only": 0.0
+    }
+   },
+   "cppcheck": {
+    "all": {
+     "pairs": 1225,
+     "P_C": 6,
+     "P_R": 1,
+     "discordant_share": 0.0057,
+     "discordant_share_ci95": [
+      0.0008,
+      0.0136
+     ],
+     "net_discrimination": 0.0041,
+     "net_discrimination_ci95": [
+      -0.0009,
+      0.0122
+     ],
+     "binomial_p_reference_only": 0.125
+    }
+   },
+   "flawfinder": {
+    "all": {
+     "pairs": 1225,
+     "P_C": 14,
+     "P_R": 8,
+     "discordant_share": 0.018,
+     "discordant_share_ci95": [
+      0.0108,
+      0.0263
+     ],
+     "net_discrimination": 0.0049,
+     "net_discrimination_ci95": [
+      -0.0031,
+      0.0129
+     ],
+     "binomial_p_reference_only": 0.2863
+    }
+   },
+   "semgrep": {
+    "all": {
+     "pairs": 1225,
+     "P_C": 10,
+     "P_R": 4,
+     "discordant_share": 0.0114,
+     "discordant_share_ci95": [
+      0.0044,
+      0.02
+     ],
+     "net_discrimination": 0.0049,
+     "net_discrimination_ci95": [
+      -0.0024,
+      0.0133
+     ],
+     "binomial_p_reference_only": 0.1796
+    }
+   }
+  },
+  "val": {
+   "mvam_v1164": {
+    "all": {
+     "pairs": 1031,
+     "P_C": 26,
+     "P_R": 30,
+     "discordant_share": 0.0543,
+     "discordant_share_ci95": [
+      0.029,
+      0.0914
+     ],
+     "net_discrimination": -0.0039,
+     "net_discrimination_ci95": [
+      -0.0343,
+      0.0186
+     ],
+     "binomial_p_reference_only": 0.6889
+    }
+   },
+   "cppcheck": {
+    "all": {
+     "pairs": 1031,
+     "P_C": 9,
+     "P_R": 0,
+     "discordant_share": 0.0087,
+     "discordant_share_ci95": [
+      0.0,
+      0.0286
+     ],
+     "net_discrimination": 0.0087,
+     "net_discrimination_ci95": [
+      0.0,
+      0.0286
+     ],
+     "binomial_p_reference_only": 0.0039
+    }
+   },
+   "flawfinder": {
+    "all": {
+     "pairs": 1031,
+     "P_C": 6,
+     "P_R": 2,
+     "discordant_share": 0.0078,
+     "discordant_share_ci95": [
+      0.0027,
+      0.0163
+     ],
+     "net_discrimination": 0.0039,
+     "net_discrimination_ci95": [
+      -0.0013,
+      0.0111
+     ],
+     "binomial_p_reference_only": 0.2891
+    }
+   },
+   "semgrep": {
+    "all": {
+     "pairs": 1031,
+     "P_C": 7,
+     "P_R": 2,
+     "discordant_share": 0.0087,
+     "discordant_share_ci95": [
+      0.0012,
+      0.0224
+     ],
+     "net_discrimination": 0.0048,
+     "net_discrimination_ci95": [
+      -0.0034,
+      0.0168
+     ],
+     "binomial_p_reference_only": 0.1797
+    }
+   }
+  },
+  "test_T": {
+   "mvam_v1164": {
+    "all": {
+     "pairs": 1159,
+     "P_C": 14,
+     "P_R": 9,
+     "discordant_share": 0.0198,
+     "discordant_share_ci95": [
+      0.0116,
+      0.0311
+     ],
+     "net_discrimination": 0.0043,
+     "net_discrimination_ci95": [
+      -0.0036,
+      0.0134
+     ],
+     "binomial_p_reference_only": 0.4049
+    },
+    "test_TP_subset": {
+     "pairs": 271,
+     "P_C": 4,
+     "P_R": 4,
+     "discordant_share": 0.0295,
+     "discordant_share_ci95": [
+      0.0109,
+      0.0541
+     ],
+     "net_discrimination": 0.0,
+     "net_discrimination_ci95": [
+      -0.0227,
+      0.0233
+     ],
+     "binomial_p_reference_only": 1.0
+    }
+   },
+   "cppcheck": {
+    "all": {
+     "pairs": 1159,
+     "P_C": 7,
+     "P_R": 1,
+     "discordant_share": 0.0069,
+     "discordant_share_ci95": [
+      0.0019,
+      0.0144
+     ],
+     "net_discrimination": 0.0052,
+     "net_discrimination_ci95": [
+      0.0,
+      0.0123
+     ],
+     "binomial_p_reference_only": 0.0703
+    },
+    "test_TP_subset": {
+     "pairs": 271,
+     "P_C": 5,
+     "P_R": 0,
+     "discordant_share": 0.0185,
+     "discordant_share_ci95": [
+      0.0,
+      0.0426
+     ],
+     "net_discrimination": 0.0185,
+     "net_discrimination_ci95": [
+      0.0,
+      0.0426
+     ],
+     "binomial_p_reference_only": 0.0625
+    }
+   },
+   "flawfinder": {
+    "all": {
+     "pairs": 1159,
+     "P_C": 2,
+     "P_R": 1,
+     "discordant_share": 0.0026,
+     "discordant_share_ci95": [
+      0.0,
+      0.0059
+     ],
+     "net_discrimination": 0.0009,
+     "net_discrimination_ci95": [
+      -0.002,
+      0.004
+     ],
+     "binomial_p_reference_only": 1.0
+    },
+    "test_TP_subset": {
+     "pairs": 271,
+     "P_C": 1,
+     "P_R": 1,
+     "discordant_share": 0.0074,
+     "discordant_share_ci95": [
+      0.0,
+      0.0199
+     ],
+     "net_discrimination": 0.0,
+     "net_discrimination_ci95": [
+      -0.0103,
+      0.0112
+     ],
+     "binomial_p_reference_only": 1.0
+    }
+   },
+   "semgrep": {
+    "all": {
+     "pairs": 1159,
+     "P_C": 20,
+     "P_R": 1,
+     "discordant_share": 0.0181,
+     "discordant_share_ci95": [
+      0.0011,
+      0.0422
+     ],
+     "net_discrimination": 0.0164,
+     "net_discrimination_ci95": [
+      -0.001,
+      0.0404
+     ],
+     "binomial_p_reference_only": 0.0
+    },
+    "test_TP_subset": {
+     "pairs": 271,
+     "P_C": 0,
+     "P_R": 0,
+     "discordant_share": 0.0,
+     "discordant_share_ci95": [
+      0.0,
+      0.0
+     ],
+     "net_discrimination": 0.0,
+     "net_discrimination_ci95": [
+      0.0,
+      0.0
+     ],
+     "binomial_p_reference_only": 1.0
+    }
+   }
+  }
+ },
+ "RQ2_switches": {
+  "dev": {
+   "all": {
+    "full_noTrackA": {
+     "pairs_class_changed": 406,
+     "left_P_C": 403,
+     "entered_P_C": 0,
+     "transitions": {
+      "P_C->P_V": 403,
+      "P_B->P_V": 3
+     }
+    },
+    "generic": {
+     "pairs_class_changed": 373,
+     "left_P_C": 367,
+     "entered_P_C": 0,
+     "transitions": {
+      "P_C->P_B": 367,
+      "P_V->P_B": 4,
+      "P_V->P_R": 2
+     }
+    },
+    "generic_noTrackA": {
+     "pairs_class_changed": 768,
+     "left_P_C": 760,
+     "entered_P_C": 0,
+     "transitions": {
+      "P_C->P_V": 397,
+      "P_C->P_B": 360,
+      "P_C->P_R": 3,
+      "P_V->P_B": 3,
+      "P_B->P_V": 3,
+      "P_V->P_R": 2
+     }
+    },
+    "specialised": {
+     "pairs_class_changed": 543,
+     "left_P_C": 406,
+     "entered_P_C": 3,
+     "transitions": {
+      "P_C->P_B": 406,
+      "P_V->P_B": 119,
+      "P_R->P_B": 15,
+      "P_V->P_C": 3
+     }
+    }
+   }
+  },
+  "val": {
+   "all": {
+    "full_noTrackA": {
+     "pairs_class_changed": 4,
+     "left_P_C": 0,
+     "entered_P_C": 0,
+     "transitions": {
+      "P_B->P_V": 3,
+      "P_R->P_V": 1
+     }
+    },
+    "generic": {
+     "pairs_class_changed": 0,
+     "left_P_C": 0,
+     "entered_P_C": 0,
+     "transitions": {}
+    },
+    "generic_noTrackA": {
+     "pairs_class_changed": 4,
+     "left_P_C": 0,
+     "entered_P_C": 0,
+     "transitions": {
+      "P_B->P_V": 3,
+      "P_R->P_V": 1
+     }
+    },
+    "specialised": {
+     "pairs_class_changed": 453,
+     "left_P_C": 26,
+     "entered_P_C": 5,
+     "transitions": {
+      "P_V->P_B": 392,
+      "P_R->P_B": 30,
+      "P_V->P_C": 5,
+      "P_C->P_B": 26
+     }
+    }
+   }
+  },
+  "test_T": {
+   "all": {
+    "full_noTrackA": {
+     "pairs_class_changed": 1,
+     "left_P_C": 0,
+     "entered_P_C": 0,
+     "transitions": {
+      "P_B->P_V": 1
+     }
+    },
+    "generic": {
+     "pairs_class_changed": 1,
+     "left_P_C": 0,
+     "entered_P_C": 0,
+     "transitions": {
+      "P_V->P_B": 1
+     }
+    },
+    "generic_noTrackA": {
+     "pairs_class_changed": 2,
+     "left_P_C": 0,
+     "entered_P_C": 0,
+     "transitions": {
+      "P_B->P_V": 1,
+      "P_V->P_B": 1
+     }
+    },
+    "specialised": {
+     "pairs_class_changed": 474,
+     "left_P_C": 12,
+     "entered_P_C": 3,
+     "transitions": {
+      "P_V->P_B": 450,
+      "P_C->P_B": 12,
+      "P_R->P_B": 9,
+      "P_V->P_C": 3
+     }
+    }
+   },
+   "test_TP_subset": {
+    "full_noTrackA": {
+     "pairs_class_changed": 0,
+     "left_P_C": 0,
+     "entered_P_C": 0,
+     "transitions": {}
+    },
+    "generic": {
+     "pairs_class_changed": 0,
+     "left_P_C": 0,
+     "entered_P_C": 0,
+     "transitions": {}
+    },
+    "generic_noTrackA": {
+     "pairs_class_changed": 0,
+     "left_P_C": 0,
+     "entered_P_C": 0,
+     "transitions": {}
+    },
+    "specialised": {
+     "pairs_class_changed": 114,
+     "left_P_C": 3,
+     "entered_P_C": 3,
+     "transitions": {
+      "P_V->P_B": 104,
+      "P_C->P_B": 3,
+      "P_V->P_C": 3,
+      "P_R->P_B": 4
+     }
+    }
+   }
+  }
+ }
+}
